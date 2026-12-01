@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local environment & temp files
+.env
+*.log
+*.tmp
+*.bak
+*.zip
+
+# LibreOffice lock files
+.~lock*#
+
+# Dataset
+dataset/
+*.csv
