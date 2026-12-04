@@ -1,0 +1,513 @@
+menu_option_id,menu_item_id,category,name,extra_price
+1,4,Side Upgrade,Sweet Potato Fries,3.25
+2,4,Side Upgrade,French Fries,2.25
+3,4,Side Upgrade,Onion Rings,2.75
+4,7,Tortilla,Flour Tortilla,0.00
+5,7,Tortilla,Crispy Shell,0.00
+6,7,Tortilla,Soft Corn Tortilla,0.00
+7,8,Side Add-on,French Fries,3.00
+8,8,Side Add-on,House Side Salad,3.25
+9,8,Side Add-on,Steamed Vegetables,3.00
+10,13,Side Add-on,House Side Salad,2.75
+11,13,Side Add-on,Steamed Vegetables,2.00
+12,13,Side Add-on,French Fries,3.00
+13,16,,Large Portion,2.00
+14,16,Portion Size,Regular Portion,0.00
+15,16,Preparation,Sauce on the Side,0.00
+16,16,Preparation,Include Utensils,0.00
+17,24,Side Add-on,Steamed Vegetables,2.25
+18,24,Side Add-on,House Side Salad,2.50
+19,24,Side Add-on,French Fries,2.25
+20,24,Portion Size,Large Portion,2.00
+21,24,,Regular Portion,0.00
+22,26,Extras,Steamed Rice,2.00
+23,26,Extras,Garlic Chili Oil,0.50
+24,26,Spice Level,Mild,0.00
+25,26,Spice Level,Medium,0.00
+26,30,Sides,Baked Potato,3.00
+27,30,Sides,Grilled Asparagus,3.75
+28,31,Side Add-on,French Fries,2.75
+29,31,Side Add-on,Steamed Vegetables,2.00
+30,31,,Regular Portion,0.00
+31,31,Portion Size,Large Portion,3.00
+32,32,,Regular Ice,0.00
+33,32,Ice Level,No Ice,0.00
+34,34,,Chimichurri Sauce,1.50
+35,34,Sauce or Glaze,Hickory BBQ Glaze,0.75
+36,34,Sides,Grilled Asparagus,3.00
+37,34,Sides,Garlic Mashed Potatoes,2.50
+38,34,Sides,Baked Potato,2.75
+39,37,,Whipped Cream,0.50
+40,37,,Salted Caramel,1.25
+41,39,Side Add-on,House Side Salad,3.25
+42,39,Side Add-on,Steamed Vegetables,2.25
+43,39,Side Add-on,French Fries,2.25
+44,39,Preparation,Sauce on the Side,0.00
+45,39,Preparation,Extra Crispy,0.25
+46,39,Preparation,Include Utensils,0.00
+47,40,Sweetness,Full Sweet,0.00
+48,40,Sweetness,Half Sweet,0.00
+49,44,Sweetness,Half Sweet,0.00
+50,44,Sweetness,Lightly Sweet,0.00
+51,44,,Boba Pearls,0.75
+52,44,,Extra Espresso Shot,1.00
+53,44,Toppings,Cold Foam,1.00
+54,45,Sweet Toppings,Salted Caramel,0.75
+55,45,Sweet Toppings,Fresh Strawberries,1.25
+56,45,Sweet Toppings,Hot Fudge,1.25
+57,46,Side Add-on,French Fries,3.00
+58,46,,Steamed Vegetables,2.75
+59,46,Side Add-on,House Side Salad,3.25
+60,46,,Sauce on the Side,0.00
+61,46,Preparation,Extra Crispy,0.00
+62,46,Preparation,Include Utensils,0.00
+63,48,Dipping Sauce,Ranch Dip,0.75
+64,48,Dipping Sauce,Garlic Butter,1.00
+65,49,Sweet Toppings,Whipped Cream,0.75
+66,49,Sweet Toppings,Vanilla Ice Cream Scoop,2.00
+67,49,Serving Temp,Warmed Up,0.00
+68,49,,Room Temperature,0.00
+69,50,Sides,Garlic Bread,2.50
+70,50,Sides,Extra Marinara Sauce,1.00
+71,50,Pasta Shape,Fettuccine,0.00
+72,50,Pasta Shape,Penne,0.00
+73,55,Preparation,Sauce on the Side,0.00
+74,55,Preparation,Extra Crispy,0.25
+75,55,Preparation,Include Utensils,0.00
+76,56,Side Add-on,French Fries,2.75
+77,56,Side Add-on,Steamed Vegetables,2.75
+78,58,Extra Toppings,Mushrooms,1.00
+79,58,Extra Toppings,Extra Mozzarella,1.25
+80,58,Extra Toppings,Pepperoni,1.75
+81,58,Sauce,Garlic White Sauce,1.00
+82,58,Sauce,Basil Pesto,1.00
+83,58,Sauce,Extra Sauce,0.75
+84,59,Dipping Sauce,Hot Honey Drizzle,1.25
+85,59,Dipping Sauce,Ranch Dip,1.00
+86,60,Preparation,Include Utensils,0.00
+87,60,Preparation,Extra Crispy,0.25
+88,60,Preparation,Sauce on the Side,0.00
+89,61,Side Add-on,French Fries,2.25
+90,61,Side Add-on,House Side Salad,2.50
+91,66,Add-ons,Grilled Chicken,3.25
+92,66,,Shaved Parmesan,1.50
+93,66,Sides,Extra Marinara Sauce,1.00
+94,66,Sides,Garlic Bread,2.75
+95,67,Preparation,Include Utensils,0.00
+96,67,Preparation,Sauce on the Side,0.00
+97,67,Preparation,Extra Crispy,0.00
+98,69,Add-ons,Smoked Bacon,1.75
+99,69,Add-ons,Sauteed Mushrooms,1.50
+100,73,Bread or Wrap,Whole Wheat Wrap,0.50
+101,73,,Sourdough,0.00
+102,73,Preparation,Cut in Half,0.00
+103,73,,Sauce on the Side,0.00
+104,78,,Feta Cheese,1.25
+105,78,Add-ons,Grilled Chicken,3.25
+106,78,Preparation,No Onions,0.00
+107,78,Preparation,Light Dressing,0.00
+108,81,Extras,Avocado,1.75
+109,81,,Roasted Red Peppers,1.25
+110,81,Extras,Chipotle Mayo,0.25
+111,81,Bread or Wrap,Sourdough,0.25
+112,81,Bread or Wrap,Ciabatta,1.00
+113,87,Portion Size,Regular Portion,0.00
+114,87,Portion Size,Large Portion,3.00
+115,90,Spice Level,Spicy,0.00
+116,90,,Extra Spicy,0.50
+117,90,Spice Level,Mild,0.00
+118,94,Ice Level,Less Ice,0.00
+119,94,Ice Level,Regular Ice,0.00
+120,94,Drink Size,Medium (16 oz),0.25
+121,94,Drink Size,Small (12 oz),0.00
+122,95,Drink Size,Medium (16 oz),0.25
+123,95,Drink Size,Large (20 oz),0.75
+124,95,Toppings,Whipped Cream,0.50
+125,95,Toppings,Extra Espresso Shot,1.25
+126,97,Protein Add-on,Tiger Shrimp,4.00
+127,97,,Crispy Tofu,1.75
+128,98,Portion Size,Large,1.50
+129,98,Portion Size,Regular,0.00
+130,102,Spice Level,Medium,0.00
+131,102,Spice Level,Mild,0.00
+132,102,Spice Level,Spicy,0.00
+133,104,Temperature,Iced,0.25
+134,104,Temperature,Hot,0.00
+135,104,Temperature,Blended,0.50
+136,105,Sweetness,Half Sweet,0.00
+137,105,Sweetness,Lightly Sweet,0.00
+138,105,,Boba Pearls,1.00
+139,105,,Extra Espresso Shot,1.50
+140,105,Toppings,Whipped Cream,0.75
+141,106,Sweetness,Half Sweet,0.00
+142,106,Sweetness,Full Sweet,0.00
+143,112,Ice Level,Light Ice,0.00
+144,112,Ice Level,Regular Ice,0.00
+145,113,Dressing,Lemon Herb Vinaigrette,0.00
+146,113,Dressing,Caesar Dressing,0.00
+147,116,Dressing,Ranch Dressing,0.00
+148,116,,Lemon Herb Vinaigrette,0.00
+149,116,Dressing,Caesar Dressing,0.00
+150,116,Add-ons,Garlic Croutons,1.00
+151,116,Add-ons,Avocado,1.75
+152,118,,Sour Cream,0.50
+153,118,Toppings,Fresh Guacamole,1.75
+154,118,,Red Chile Salsa,0.00
+155,118,Salsa,Salsa Verde,0.50
+156,118,Salsa,Pico de Gallo,0.00
+157,119,Portion Size,Regular,0.00
+158,119,Portion Size,Large,1.75
+159,119,Dipping Sauce,BBQ Sauce,0.75
+160,119,Dipping Sauce,Spicy Mayo,0.50
+161,119,Dipping Sauce,House Ranch,0.50
+162,125,Roll Add-ons,Avocado,1.75
+163,125,,Tempura Crunch,1.00
+164,125,Roll Add-ons,Tobiko,2.00
+165,125,Sushi Sauce,Spicy Mayo,0.50
+166,125,Sushi Sauce,Extra Wasabi and Ginger,0.00
+167,125,Sushi Sauce,Eel Sauce,0.50
+168,126,Roll Add-ons,Avocado,1.75
+169,126,Roll Add-ons,Tempura Crunch,1.00
+170,127,Portion Size,Regular,0.00
+171,127,Portion Size,Large,2.00
+172,127,Dipping Sauce,BBQ Sauce,0.50
+173,127,Dipping Sauce,Spicy Mayo,0.75
+174,128,Dressing,Caesar Dressing,0.00
+175,128,Dressing,Lemon Herb Vinaigrette,0.00
+176,128,Add-ons,Garlic Croutons,1.00
+177,128,,Grilled Chicken,3.75
+178,131,,Cherry Flavor Shot,0.25
+179,131,Add-ins,Fresh Lime Wedge,0.00
+180,131,Add-ins,Fresh Lemon Wedge,0.25
+181,133,Roll Add-ons,Tobiko,2.00
+182,133,,Avocado,1.25
+183,134,Add-ons,Feta Cheese,1.25
+184,134,Add-ons,Garlic Croutons,0.50
+185,136,Toppings,Queso Blanco,1.50
+186,136,Toppings,Sour Cream,0.50
+187,136,Toppings,Fresh Guacamole,2.00
+188,136,Tortilla,Soft Corn Tortilla,0.00
+189,136,Tortilla,Flour Tortilla,0.00
+190,136,Tortilla,Crispy Shell,0.00
+191,139,Roll Add-ons,Avocado,1.75
+192,139,Roll Add-ons,Tobiko,1.75
+193,139,,Tempura Crunch,0.75
+194,141,Roll Add-ons,Tempura Crunch,1.00
+195,141,Roll Add-ons,Avocado,1.25
+196,141,Roll Add-ons,Tobiko,2.00
+197,151,Preparation,Extra Crispy,0.50
+198,151,,Sauce on the Side,0.00
+199,153,Breakfast Sides,Sourdough Toast,1.50
+200,153,Breakfast Sides,Bacon Strips,2.25
+201,153,Breakfast Sides,Fresh Fruit,2.75
+202,154,Milk Option,Whole Milk,0.00
+203,154,Milk Option,Oat Milk,0.75
+204,154,,Soy Milk,0.75
+205,156,Breakfast Sides,Sourdough Toast,1.25
+206,156,,Bacon Strips,2.00
+207,156,Egg Style,Scrambled,0.00
+208,156,Egg Style,Sunny-Side Up,0.00
+209,156,Egg Style,Egg Whites,1.00
+210,157,Add-ins,Fresh Lime Wedge,0.00
+211,157,Add-ins,Cherry Flavor Shot,0.25
+212,157,Add-ins,Fresh Lemon Wedge,0.25
+213,157,Cup Size,Large (32 oz),0.75
+214,157,Cup Size,Medium (22 oz),0.50
+215,158,Ice Level,No Ice,0.00
+216,158,Ice Level,Less Ice,0.00
+217,158,,Regular Ice,0.00
+218,160,Cup Size,Medium (22 oz),0.75
+219,160,Cup Size,Regular (16 oz),0.00
+220,160,Cup Size,Large (32 oz),1.25
+221,162,Side Add-on,French Fries,3.00
+222,162,Side Add-on,Steamed Vegetables,3.00
+223,162,Side Add-on,House Side Salad,2.50
+224,165,Egg Style,Scrambled,0.00
+225,165,Egg Style,Egg Whites,1.25
+226,166,Ice Level,No Ice,0.00
+227,166,Ice Level,Light Ice,0.00
+228,166,Ice Level,Regular Ice,0.00
+229,167,Preparation,Extra Crispy,0.25
+230,167,Preparation,Sauce on the Side,0.00
+231,167,Preparation,Include Utensils,0.00
+232,167,Portion Size,Regular Portion,0.00
+233,167,Portion Size,Large Portion,2.50
+234,168,,Roasted Red Peppers,0.75
+235,168,Extras,Crispy Bacon,1.75
+236,170,Toppings,Cold Foam,1.25
+237,170,Toppings,Whipped Cream,0.75
+238,170,Toppings,Boba Pearls,1.00
+239,175,Add-ins,Fresh Lemon Wedge,0.25
+240,175,Add-ins,Fresh Lime Wedge,0.00
+241,175,Add-ins,Cherry Flavor Shot,0.50
+242,176,Side Add-on,Steamed Vegetables,2.25
+243,176,Side Add-on,French Fries,2.50
+244,176,,House Side Salad,3.25
+245,177,Side Add-on,French Fries,2.75
+246,177,Side Add-on,Steamed Vegetables,2.50
+247,180,Cheese,Provolone,0.75
+248,180,,Sharp Cheddar,0.75
+249,180,Cheese,Swiss Cheese,0.75
+250,182,Side Add-on,French Fries,3.00
+251,182,Side Add-on,House Side Salad,2.50
+252,182,Side Add-on,Steamed Vegetables,2.25
+253,183,Toppings,Whipped Cream,0.75
+254,183,Toppings,Cold Foam,1.25
+255,183,Milk Option,Whole Milk,0.00
+256,183,,Soy Milk,0.50
+257,183,Milk Option,Oat Milk,0.75
+258,184,Bread or Wrap,Ciabatta,0.75
+259,184,Bread or Wrap,Whole Wheat Wrap,0.00
+260,185,Egg Style,Over Easy,0.00
+261,185,Egg Style,Sunny-Side Up,0.00
+262,185,Breakfast Sides,Hash Browns,2.25
+263,185,Breakfast Sides,Fresh Fruit,2.25
+264,186,Cup Size,Medium (22 oz),0.25
+265,186,Cup Size,Regular (16 oz),0.00
+266,186,Cup Size,Large (32 oz),1.00
+267,190,Dressing,Ranch Dressing,0.00
+268,190,Dressing,Caesar Dressing,0.00
+269,190,Dressing,Lemon Herb Vinaigrette,0.00
+270,190,Add-ons,Garlic Croutons,0.75
+271,190,,Avocado,1.75
+272,190,Add-ons,Feta Cheese,1.50
+273,195,Side Add-on,House Side Salad,2.50
+274,195,Side Add-on,French Fries,2.75
+275,197,Toppings,Sour Cream,0.75
+276,197,,Fresh Guacamole,1.75
+277,199,Preparation,Include Utensils,0.00
+278,199,Preparation,Extra Crispy,0.25
+279,199,Preparation,Sauce on the Side,0.00
+280,205,Temperature,Iced,0.00
+281,205,,Blended,0.50
+282,205,Drink Size,Large (20 oz),1.25
+283,205,,Medium (16 oz),0.00
+284,205,Drink Size,Small (12 oz),0.00
+285,206,Serving Temp,Room Temperature,0.00
+286,206,Serving Temp,Warmed Up,0.00
+287,206,Sweet Toppings,Vanilla Ice Cream Scoop,2.25
+288,206,,Hot Fudge,1.00
+289,206,Sweet Toppings,Fresh Strawberries,1.00
+290,207,Preparation,Cut in Half,0.00
+291,207,Preparation,Toasted,0.00
+292,207,Preparation,Sauce on the Side,0.00
+293,207,,Whole Wheat Wrap,0.50
+294,207,Bread or Wrap,Sourdough,0.00
+295,208,Sweet Toppings,Hot Fudge,0.75
+296,208,Sweet Toppings,Vanilla Ice Cream Scoop,2.50
+297,209,Sweet Toppings,Vanilla Ice Cream Scoop,2.50
+298,209,Sweet Toppings,Salted Caramel,1.25
+299,209,Sweet Toppings,Fresh Strawberries,1.75
+300,210,Side Add-on,Steamed Vegetables,2.25
+301,210,Side Add-on,French Fries,3.00
+302,210,Side Add-on,House Side Salad,3.25
+303,210,Portion Size,Regular Portion,0.00
+304,210,Portion Size,Large Portion,2.75
+305,218,Breakfast Sides,Sourdough Toast,1.75
+306,218,Breakfast Sides,Bacon Strips,2.75
+307,218,Breakfast Sides,Fresh Fruit,2.25
+308,221,,Fresh Fruit,3.00
+309,221,Breakfast Sides,Bacon Strips,2.25
+310,221,Egg Style,Scrambled,0.00
+311,221,,Sunny-Side Up,0.00
+312,222,Drink Size,Medium (16 oz),0.00
+313,222,Drink Size,Large (20 oz),1.00
+314,223,Spice Level,Medium,0.00
+315,223,Spice Level,Mild,0.00
+316,223,Spice Level,Extra Spicy,0.25
+317,223,Protein Add-on,Crispy Tofu,1.50
+318,227,Preparation,Light Dressing,0.00
+319,227,,Dressing on the Side,0.00
+320,227,Preparation,No Onions,0.00
+321,233,Portion Size,Large Portion,2.50
+322,233,Portion Size,Regular Portion,0.00
+323,239,Toppings,Boba Pearls,0.75
+324,239,Toppings,Whipped Cream,0.75
+325,239,Toppings,Cold Foam,1.00
+326,239,Sweetness,Unsweetened,0.00
+327,239,Sweetness,Lightly Sweet,0.00
+328,239,Sweetness,Full Sweet,0.00
+329,243,,Garlic Butter,0.50
+330,243,Dipping Sauce,Ranch Dip,0.50
+331,243,Dipping Sauce,Hot Honey Drizzle,1.25
+332,251,Cup Size,Large (32 oz),0.75
+333,251,Cup Size,Regular (16 oz),0.00
+334,251,Add-ins,Cherry Flavor Shot,0.50
+335,251,Add-ins,Fresh Lime Wedge,0.00
+336,251,Add-ins,Fresh Lemon Wedge,0.00
+337,254,Dipping Sauce,Spicy Mayo,0.50
+338,254,Dipping Sauce,House Ranch,0.75
+339,254,Dipping Sauce,Honey Mustard,0.75
+340,257,,Fresh Fruit,2.25
+341,257,Breakfast Sides,Sourdough Toast,2.00
+342,259,Add-ins,Cherry Flavor Shot,0.25
+343,259,Add-ins,Fresh Lemon Wedge,0.25
+344,259,Add-ins,Fresh Lime Wedge,0.00
+345,261,Portion Size,Large Portion,2.00
+346,261,,Regular Portion,0.00
+347,262,Side Add-on,House Side Salad,2.50
+348,262,Side Add-on,Steamed Vegetables,2.50
+349,262,Side Add-on,French Fries,2.50
+350,268,Ice Level,Light Ice,0.00
+351,268,Ice Level,No Ice,0.00
+352,268,Ice Level,Regular Ice,0.00
+353,269,,Steamed Vegetables,2.25
+354,269,Side Add-on,House Side Salad,3.25
+355,272,Preparation,Sauce on the Side,0.00
+356,272,Preparation,Extra Crispy,0.50
+357,272,Side Add-on,Steamed Vegetables,3.00
+358,272,Side Add-on,House Side Salad,3.00
+359,273,Add-ons,Garlic Croutons,1.00
+360,273,Add-ons,Avocado,2.00
+361,273,Add-ons,Feta Cheese,1.25
+362,276,Preparation,Sauce on the Side,0.00
+363,276,Preparation,Cut in Half,0.00
+364,276,Preparation,Toasted,0.00
+365,276,Cheese,Provolone,0.75
+366,276,Cheese,Sharp Cheddar,0.75
+367,279,Preparation,Sauce on the Side,0.00
+368,279,Preparation,Toasted,0.00
+369,280,Preparation,Light Dressing,0.00
+370,280,,Dressing on the Side,0.00
+371,282,Cup Size,Medium (22 oz),0.25
+372,282,Cup Size,Large (32 oz),1.00
+373,282,Cup Size,Regular (16 oz),0.00
+374,282,Ice Level,No Ice,0.00
+375,282,Ice Level,Light Ice,0.00
+376,285,Side Add-on,House Side Salad,3.25
+377,285,Side Add-on,Steamed Vegetables,2.25
+378,285,,French Fries,2.25
+379,286,Add-ins,Fresh Lemon Wedge,0.25
+380,286,Add-ins,Cherry Flavor Shot,0.25
+381,287,Extras,Crispy Bacon,2.25
+382,287,,Avocado,1.50
+383,288,,Provolone,1.00
+384,288,Cheese,Swiss Cheese,1.00
+385,288,Cheese,Sharp Cheddar,0.75
+386,288,Extras,Roasted Red Peppers,0.75
+387,288,Extras,Chipotle Mayo,0.00
+388,288,Extras,Crispy Bacon,1.75
+389,290,Preparation,Sauce on the Side,0.00
+390,290,Preparation,Toasted,0.00
+391,290,Preparation,Cut in Half,0.00
+392,291,Spice Level,Spicy,0.00
+393,291,,Medium,0.00
+394,291,Spice Level,Extra Spicy,0.25
+395,292,Portion Size,Large,2.00
+396,292,Portion Size,Regular,0.00
+397,292,Dipping Sauce,BBQ Sauce,0.50
+398,292,Dipping Sauce,Spicy Mayo,0.75
+399,296,Portion Size,Regular Portion,0.00
+400,296,Portion Size,Large Portion,2.00
+401,296,Side Add-on,French Fries,2.75
+402,296,Side Add-on,House Side Salad,3.25
+403,296,Side Add-on,Steamed Vegetables,2.75
+404,297,Portion Size,Large Portion,2.75
+405,297,Portion Size,Regular Portion,0.00
+406,297,,Sauce on the Side,0.00
+407,297,,Extra Crispy,0.50
+408,298,Portion Size,Regular Portion,0.00
+409,298,Portion Size,Large Portion,2.50
+410,298,Preparation,Extra Crispy,0.00
+411,298,Preparation,Include Utensils,0.00
+412,298,,Sauce on the Side,0.00
+413,299,,Regular,0.00
+414,299,,Large,2.50
+415,301,Portion Size,Large Portion,2.75
+416,301,Portion Size,Regular Portion,0.00
+417,301,,Steamed Vegetables,2.25
+418,301,Side Add-on,French Fries,2.75
+419,301,Side Add-on,House Side Salad,3.25
+420,305,Protein Add-on,Extra Chicken,2.75
+421,305,,Tiger Shrimp,3.25
+422,307,Side Add-on,Steamed Vegetables,2.75
+423,307,Side Add-on,French Fries,2.25
+424,307,Preparation,Sauce on the Side,0.00
+425,307,,Extra Crispy,0.25
+426,309,Portion Size,Large,2.25
+427,309,,Regular,0.00
+428,309,Dipping Sauce,Honey Mustard,0.75
+429,309,Dipping Sauce,BBQ Sauce,0.75
+430,321,,Extra Crispy,0.00
+431,321,Preparation,Include Utensils,0.00
+432,324,Dipping Sauce,Honey Mustard,0.75
+433,324,Dipping Sauce,BBQ Sauce,0.50
+434,325,Extras,Avocado,1.50
+435,325,Extras,Crispy Bacon,1.50
+436,325,Extras,Roasted Red Peppers,0.75
+437,326,Add-ons,Avocado,2.00
+438,326,Add-ons,Fried Egg,1.50
+439,326,Add-ons,Smoked Bacon,2.25
+440,329,Preparation,Sauce on the Side,0.00
+441,329,Preparation,Extra Crispy,0.50
+442,329,Side Add-on,Steamed Vegetables,2.25
+443,329,Side Add-on,French Fries,2.25
+444,329,Side Add-on,House Side Salad,3.25
+445,331,Portion Size,Large Portion,3.00
+446,331,Portion Size,Regular Portion,0.00
+447,331,Preparation,Sauce on the Side,0.00
+448,331,Preparation,Include Utensils,0.00
+449,338,Side Add-on,Steamed Vegetables,2.75
+450,338,Side Add-on,French Fries,3.00
+451,338,Side Add-on,House Side Salad,2.75
+452,340,Side Add-on,Steamed Vegetables,2.75
+453,340,,House Side Salad,3.00
+454,340,,Regular Portion,0.00
+455,340,Portion Size,Large Portion,2.00
+456,345,Portion Size,Regular Portion,0.00
+457,345,,Large Portion,2.75
+458,348,Portion Size,Regular Portion,0.00
+459,348,Portion Size,Large Portion,3.25
+460,351,Ice Level,Light Ice,0.00
+461,351,Ice Level,Regular Ice,0.00
+462,351,Ice Level,No Ice,0.00
+463,352,Dipping Sauce,Garlic Butter,0.50
+464,352,Dipping Sauce,Ranch Dip,1.00
+465,352,Dipping Sauce,Hot Honey Drizzle,1.50
+466,354,Serving Temp,Warmed Up,0.00
+467,354,Serving Temp,Room Temperature,0.00
+468,358,,Hot Honey Drizzle,1.50
+469,358,Dipping Sauce,Garlic Butter,1.00
+470,358,,Gluten-Free Crust,3.50
+471,358,Crust Style,Hand-Tossed,0.00
+472,359,Preparation,Sauce on the Side,0.00
+473,359,Preparation,Include Utensils,0.00
+474,359,Preparation,Extra Crispy,0.00
+475,360,Extra Toppings,Pepperoni,1.50
+476,360,,Mushrooms,1.25
+477,361,Portion Size,Large,1.75
+478,361,Portion Size,Regular,0.00
+479,363,Portion Size,Regular,0.00
+480,363,Portion Size,Large,1.75
+481,363,Dipping Sauce,Spicy Mayo,0.50
+482,363,Dipping Sauce,House Ranch,0.50
+483,364,Side Add-on,Steamed Vegetables,2.25
+484,364,Side Add-on,French Fries,2.25
+485,364,,House Side Salad,3.25
+486,364,Preparation,Sauce on the Side,0.00
+487,364,,Extra Crispy,0.00
+488,365,Dipping Sauce,Spicy Mayo,0.75
+489,365,Dipping Sauce,BBQ Sauce,0.50
+490,365,Portion Size,Large,1.75
+491,365,Portion Size,Regular,0.00
+492,367,Preparation,Sauce on the Side,0.00
+493,367,Preparation,Include Utensils,0.00
+494,367,Preparation,Extra Crispy,0.50
+495,367,Side Add-on,House Side Salad,3.00
+496,367,Side Add-on,French Fries,2.75
+497,367,,Steamed Vegetables,2.00
+498,369,,Toasted,0.00
+499,369,Preparation,Cut in Half,0.00
+500,370,Side Add-on,French Fries,2.25
+501,370,,Steamed Vegetables,2.75
+502,370,Preparation,Extra Crispy,0.50
+503,370,Preparation,Sauce on the Side,0.00
+504,370,,Include Utensils,0.00
+505,374,Extras,Chipotle Mayo,0.25
+506,374,Extras,Roasted Red Peppers,1.25
+507,374,Preparation,Cut in Half,0.00
+508,374,Preparation,Sauce on the Side,0.00
+509,375,Portion Size,Regular,0.00
+510,375,Portion Size,Large,2.00
+511,376,Extras,No Cilantro,0.00
+512,376,Extras,Garlic Chili Oil,0.75

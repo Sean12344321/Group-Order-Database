@@ -1,18 +1,11 @@
-# Group Order App Database
+## Quick Start
 
-## Project Structure
-```text
-final_project/
-├── .gitignore
-├── README.md
-├── schema.sql
-├── er_model.png
-├── scripts/
-│   
-└── dataset/
-    ├── restaurants.csv
-    └── restaurant-menus.csv
+請先確認已下載 postgresql 軟體，並建立資料庫(例如`createdb group_order_db`)。
 
-資料太大了放不進去 github, 要到
-https://www.kaggle.com/datasets/ahmedshahriarsakib/uber-eats-usa-restaurants-menus
-下載 csv 檔
+在專案根目錄執行以下指令初始化 Schema、建表並匯入資料（假設資料庫名稱為 `group_order_db`）：
+
+```bash
+psql -d group_order_db -c "DROP SCHEMA IF EXISTS group_order_app CASCADE;"
+psql -d group_order_db -f schema.sql
+psql -d group_order_db -f import_data.sql
+```

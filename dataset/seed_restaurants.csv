@@ -1,0 +1,21 @@
+restaurant_id,name,phone_number,address,business_hours,created_at
+1,San Antonio Grill (McCalla),(213) 259-9883,"4760 Eastern Valley Road, Bessemer, AL, 35111",Tue-Sun 11:30-21:00 (Mon Closed),2025-06-17T23:52:31+00:00
+2,Tandoor Cuisine,(205) 965-6138,"5326 S 27th St, Milwaukee, WI, 53221","Mon-Fri 11:00-21:00, Sat-Sun 11:30-22:00",2025-05-07T15:03:08+00:00
+3,McDonald's (108th St and Forest Home),(205) 251-8811,"6000 S 108th St, Hales Corners, WI, 53130",Mon-Sun 10:30-00:00,2024-07-24T01:00:59+00:00
+4,Sbarro (3027 Charleston Town Center),(415) 743-3579,"3027, Charleston, WV, 25301",Mon-Sun 10:30-00:00,2025-01-27T13:30:27+00:00
+5,3 Eyed Fish Kitchen Bar,(205) 720-2312,"1970 Keene Rd, Richland, WA, 99352",Tue-Sun 11:30-21:00 (Mon Closed),2025-01-14T10:53:37+00:00
+6,Yangs Noodle,,"1625 NE Alberta St, Portland, OR, 97211",Mon-Sun 11:00-21:30,2024-07-14T01:14:21+00:00
+7,IJ SUSHI BURRITO,(617) 440-7615,"400 Pine St 3035, Seattle, WA, 98101",,2024-02-09T10:57:36+00:00
+8,Cracker Barrel Old Country Store (451 West Reservoir Rd),(206) 783-5033,"451 West Reservoir Rd, Woodstock, VA, 22664",Tue-Sun 11:30-21:00 (Mon Closed),2024-03-12T16:34:05+00:00
+9,Greenberry's Coffee Co,(512) 808-1651,"1805 E St NW, Washington, DC, 20006","Mon-Fri 07:00-16:00, Sat-Sun 07:30-17:00",2025-05-07T15:55:08+00:00
+10,For Five Coffee Roasters,,"2000 L Street Northwest, Washington, DC, 20006",Mon-Sun 07:00-18:00,2024-11-25T00:01:28+00:00
+11,Cold Stone Creamery (1709 Emmet St N),(617) 797-9565,"1709 Emmet St N, Charlottesville, VA, 22901",,2024-08-02T21:41:35+00:00
+12,Eggs Up Grill (John Rolfe),,"2238 John Rolfe Parkway, Henrico, VA, 23233",Mon-Sun 06:30-15:00,2024-02-04T05:50:12+00:00
+13,Benny Deluca's (Charlottesville),(617) 933-6147,"913 West Main Street, Charlottesville, VA, 22903",Mon-Sun 11:00-23:30,2024-01-03T18:05:47+00:00
+14,Good Grain ( West Jordan ),(213) 471-7484,"7092 South Redwood Road, West Jordan, UT, 84084",Mon-Sun 11:00-21:30,2024-09-16T01:56:40+00:00
+15,Subway (312 E Pipeline Rd),(212) 887-5915,,"Mon-Thu 11:00-23:00, Fri-Sat 11:00-01:00, Sun 12:00-22:00",2025-08-21T22:42:15+00:00
+16,China Spice Seafood Restaurant,(404) 523-2188,"9710 N Lamar Blvd, Austin, TX, 78753",Tue-Sun 11:30-21:00 (Mon Closed),2024-04-11T14:39:18+00:00
+17,Wendy's (1750 West Main),(205) 669-2638,"1750 West Main, League City, TX, 77573",Mon-Sun 10:30-00:00,2025-05-09T20:39:14+00:00
+18,Monster Yogurt - East Dallas,(206) 750-4492,,Mon-Sun 11:00-21:30,2024-07-22T11:12:00+00:00
+19,Papa John's (2105 Buckingham Rd Suite 2105),(415) 471-3170,"2105 Buckingham Rd., Richardson, TX, 75081",,2024-05-05T12:06:22+00:00
+20,Jason's Deli (3213 E Central Expressway Ste 200),(305) 270-5002,"3213 E Central Texas Expy, Killeen, TX, 76543",,2025-07-29T17:32:44+00:00

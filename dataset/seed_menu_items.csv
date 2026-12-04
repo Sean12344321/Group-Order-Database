@@ -1,0 +1,377 @@
+menu_item_id,restaurant_id,category,name,description,price,is_available,created_at
+1,1,A La Carte,Soft Taco,Your choice of protein.,3.25,true,2025-06-20T00:36:33+00:00
+2,1,Kid's Plates,Kid's Corn Dog and Fries Plate,,3.95,true,2025-06-19T22:21:22+00:00
+3,1,A La Carte,Chimichanga,Your choice of protein.,5.95,true,2025-06-28T04:37:55+00:00
+4,1,Kid's Plates,Kid's Cheeseburger and Fries Plate,Served with lettuce and tomato.,5.50,true,2025-06-22T23:38:18+00:00
+5,1,Picked for you,San Antonio Nachos,"Beans and cheese. Topped with guacamole, sour cream, tomato, and jalapeno. Your choice of protein.",9.95,true,2025-07-15T04:11:12+00:00
+6,1,Dinner Specials,30 Fajita Burrito,"Served with bell pepper, tomato, and onion. Topped with lettuce, cheese sauce, and sour cream. Your choice of protein.",11.95,false,2025-07-07T17:20:21+00:00
+7,1,Fajita Specials and Nachos,Fajita,"Served with (4) flour tortillas, rice, beans, guacamole salad, grilled onion, bell pepper, and tomato. Your choice of protein.",13.95,false,2025-06-25T11:56:34+00:00
+8,1,Dinner Specials,28 Pollo Loco,Grilled Chicken served on top of rice drizzled with cheese sauce.,11.50,true,2025-06-29T11:41:39+00:00
+9,1,Kid's Plates,Kid's Beef Enchilada Rice and Beans Plate,,5.50,true,2025-06-26T14:09:22+00:00
+10,1,,Texan Fajitas,"Steak, chicken, and shrimp. Served with (4) flour tortillas, rice, beans, guacamole salad, grilled onion, bell pepper, and tomato.",16.95,true,2025-06-19T04:45:12+00:00
+11,1,Combinations,Combo J (Beef taco beef enchilada and beef burrito ),"Beef taco, beef enchilada, and beef burrito.",11.50,true,2025-07-04T02:53:57+00:00
+12,1,Extras,Extra Side of Sour Cream,,1.25,true,2025-07-07T23:33:21+00:00
+13,1,Dinner Specials,44 San Antonio Sampler,"Enchilada, burrito, chile relleno, tamale, taco, and quesadilla. Serves for (2).",22.50,true,2025-06-30T01:00:39+00:00
+14,1,A La Carte,Taco,Your choice of protein.,3.25,true,2025-06-23T05:48:56+00:00
+15,1,Dinner Specials,38 Flautas,(4) Fried corn taquitos with guacamole salad. Your choice of protein.,11.25,true,2025-06-19T20:59:33+00:00
+16,2,Bake and Roll,Seekh Kebab Roll,"Minced beef kebab wrapped with lettuce, onions, and chutney.",5.99,false,2025-05-10T23:55:59+00:00
+17,2,Appetizers,Keema Samosa,3 Pieces. Seasoned ground beef filled triangle shaped flour pastry.,2.99,true,2025-05-21T04:15:23+00:00
+18,2,Curries,Mutton Karahi Curry,"Mutton cubes prepared in a wok, mixed with garlic and tomatoes. Includes free naan or side of plain rice.",11.99,true,2025-06-01T08:33:10+00:00
+19,2,Hyderabadi Cuisine,Chicken 65,Spicy deep fried boneless chicken.,9.99,true,2025-06-02T15:47:19+00:00
+20,2,Bake and Roll,Chicken Boti Roll,"Spicy red boneless chicken with lettuce, onions, and chutney.",5.99,true,2025-05-08T23:12:33+00:00
+21,2,,Paratha,,1.50,true,2025-05-20T07:23:23+00:00
+22,2,Barbecue Entrees,Reshmi Kabab,"Ground chicken minced with mint, cilantro, green onions and garlic mixed with special blend of spices, put onto skewers and baked in tandoori. Includes free naan or side of plain rice.",9.99,true,2025-05-20T12:20:34+00:00
+23,2,Picked for you,Chicken Biryani,,9.99,true,2025-06-05T14:06:29+00:00
+24,2,Naan and Breads,Keema Naan,,2.99,true,2025-05-22T20:30:46+00:00
+25,2,Rice Entrees,Vegetable Biryani,Vegetable biryani cooked in basmati rice and garnished with fried onions.,10.99,true,2025-06-01T10:54:11+00:00
+26,2,Hyderabadi Cuisine,Mutton Biryani,,10.99,true,2025-06-04T14:49:33+00:00
+27,2,,Reshmi Kebab Roll,"Minced chicken wrapped with lettuce, onions, and chutney.",5.99,true,2025-05-09T18:45:58+00:00
+28,3,Most Popular,Crispy Chicken Sandwich,,3.99,true,2024-08-02T08:31:34+00:00
+29,3,Individual Items,4 Piece McNuggets,,2.19,true,2024-08-11T10:45:09+00:00
+30,3,Individual Items,Double Filet O Fish,,5.59,true,2024-08-01T11:46:22+00:00
+31,3,Condiments,Honey Mustard,Limit of 2,0.00,true,2024-08-07T15:38:54+00:00
+32,3,,Medium Americano,,2.79,true,2024-07-24T01:29:21+00:00
+33,3,Beverages,Honest Kids Organic Apple Juice Drink,,1.39,true,2024-08-03T05:53:49+00:00
+34,3,,Filet O Fish Meal,,7.99,true,2024-08-21T04:44:51+00:00
+35,3,McCafe,Medium Sugar Free Vanilla latte,,3.49,true,2024-08-08T16:27:50+00:00
+36,3,McCafe,Medium Mango Pineapple Smoothie,,3.19,true,2024-08-14T12:10:11+00:00
+37,3,Sweets and Treats,Hot Fudge Sundae,,3.49,true,2024-08-17T20:34:38+00:00
+38,3,McCafe,Medium Iced Mocha,,3.69,true,2024-08-01T06:43:16+00:00
+39,3,Individual Items,McDouble,,2.09,true,2024-08-06T19:39:05+00:00
+40,3,McCafe,Medium Strawberry Banana Smoothie,,3.19,true,2024-08-09T07:32:20+00:00
+41,3,Beverages,Medium Mello Yello,,1.39,true,2024-08-04T10:39:29+00:00
+42,3,,Medium French Vanilla Latte,,3.49,true,2024-08-03T22:44:30+00:00
+43,3,Beverages,Medium Dr Pepper,,1.39,true,2024-07-31T04:41:46+00:00
+44,3,,Medium Mocha,,3.69,false,2024-08-04T22:16:43+00:00
+45,3,Sweets and Treats,Plain Sundae,,2.99,true,2024-08-22T17:12:07+00:00
+46,4,Picked for you,Pepperoni,"XL NY pizza made with hand-stretched dough, topped with San Marzano-style tomato sauce, 100 whole milk mozzarella and pepperoni. Made fresh daily.",15.51,true,2025-02-03T00:51:31+00:00
+47,4,Specialty Pizza and Stromboli,24 Pepperoni Stromboli,"Pepperoni, 100 whole milk mozzarella and Romano cheese rolled in hand-stretched dough, baked to perfection and topped with sesame seeds. Made fresh daily.",20.11,false,2025-02-22T08:19:15+00:00
+48,4,,Cheese,"XL NY pizza made with fresh, hand-stretched dough, topped with San Marzano-style tomato sauce and 100 whole milk mozzarella. Made fresh daily.",15.51,true,2025-02-25T11:15:35+00:00
+49,4,,Chocolate Chunk Cookie,A rich cookie loaded with chunks of chocolate.,1.83,true,2025-02-18T01:08:34+00:00
+50,4,Fresh Salads,Pasta Salad,"A mix of red and green peppers, carrots, broccoli, black olives with rotini noodles tossed with Italian dressing.",4.36,true,2025-02-21T01:37:00+00:00
+51,4,Slices,NY Veggie Slice,"XL NY Slice made with fresh, hand-stretched dough, topped with San Marzano-style tomato sauce, 100 whole milk mozzarella, spinach, tomatoes, mushrooms, green and red peppers, and black olives. Made fresh daily.",5.51,true,2025-02-23T03:49:28+00:00
+52,4,Specialty Pizza and Stromboli,Veggie,"XL NY pizza made with fresh, hand-stretched dough, topped with San Marzano-style tomato sauce, 100 whole milk mozzarella, spinach, tomatoes, mushrooms, green and red peppers, and black olives. Made fresh daily.",18.39,true,2025-02-04T06:56:23+00:00
+53,4,,Baked Ziti,"A delicious baked ziti with creamy ricotta cheese, 100 whole milk mozzarella, and grated Romano cheese mixed with pasta sauce. Made fresh daily.",6.89,true,2025-02-19T14:32:35+00:00
+54,4,Specialty Pizza and Stromboli,Hawaiian,"XL NY pizza made with fresh, hand-stretched dough, topped with San Marzano-style tomato sauce, 100 whole milk mozzarella, ham and pineapple. Made fresh daily.",16.95,true,2025-02-08T13:33:45+00:00
+55,4,Slices,Roman Supremo Slice,"Thick, Sicilian-style crust, hand-crushed Roman sauce, freshly shredded 100 whole milk mozzarella, pepperoni, mushrooms, sausage, a mix of green and red peppers, yellow onions, and black olives. Made fresh daily.",6.08,true,2025-02-10T00:35:55+00:00
+56,4,Slices,NY Cheese Slice,"XL NY Slice made with fresh, hand-stretched dough, topped with San Marzano-style tomato sauce and 100 whole milk mozzarella. Made fresh daily.",4.93,true,2025-02-21T20:51:56+00:00
+57,4,Picked for you,Create Your Own 14 LG NY Pizza,,15.51,true,2025-02-08T04:14:56+00:00
+58,4,Create Your Own,Create Your Own Pan Pizza,,22.99,true,2025-01-31T07:46:55+00:00
+59,4,Specialty Pizza and Stromboli,Spinach and Tomato,"XL NY pizza made with fresh, hand-stretched dough, topped with San Marzano-style tomato sauce, 100 whole milk mozzarella, spinach, and tomatoes. Made fresh daily.",16.95,true,2025-02-07T22:42:44+00:00
+60,4,Slices,Pan Meat Primo Slice,"Thick, hand-stretched dough, pan baked, topped with hand-crushed Roman sauce, freshly shredded 100 whole milk mozzarella, pepperoni, sausage, meatballs, ham, and bacon. Made fresh daily.",6.08,true,2025-02-12T01:59:46+00:00
+61,4,Slices,NY 4-Cheese White Slice,"XL NY Slice made with fresh, hand-stretched dough, topped with ricotta cheese sauce, 100 whole milk mozzarella, asiago and Romano cheese, with a garlic butter crust. Made fresh daily.",5.51,true,2025-01-31T11:23:14+00:00
+62,4,Dessert,Mama's Cheesecake,The original Mama Sbarro's cheesecake with a graham cracker crust.,4.59,true,2025-02-07T18:56:47+00:00
+63,4,Picked for you,Meat Primo,"XL NY Pizza made with fresh, hand-stretched dough, topped with San Marzano-style tomato sauce, 100 whole milk mozzarella, pepperoni, sausage, meatballs, ham, and bacon. Made fresh daily.",18.39,true,2025-02-03T23:32:18+00:00
+64,4,Stromboli,Individual Spinach Stromboli,"Spinach, Ricotta, freshly shredded 100 whole milk mozzarella and Romano cheese rolled in hand-stretched dough and baked to perfection, topped with sesame seeds. Made fresh daily.",7.46,true,2025-01-30T16:20:22+00:00
+65,4,Create Your Own,Create Your Own Roman Pizza,,22.99,true,2025-02-12T15:00:44+00:00
+66,4,,Spaghetti with Sauce,Spaghetti topped with marinara and garnished with finely chopped parsley.,5.16,true,2025-02-16T17:55:10+00:00
+67,4,,Individual Pepperoni Stromboli,"Pepperoni, freshly shredded 100 whole milk mozzarella and Romano cheese rolled in hand-stretched dough and baked to perfection, topped with sesame seeds. Made fresh daily.",7.46,true,2025-02-16T23:00:36+00:00
+68,4,Pasta,Meatball in Sauce,Meatballs served in pasta sauce garnished with finely chopped parsley.,2.06,false,2025-02-24T22:00:33+00:00
+69,5,Picked for you,Cheeseburger,"House ground beef, brioche bun, cheddar cheese, lettuce, tomato, onion, pickle, love sauce, and crinkle cut fries.",16.90,true,2025-02-02T07:56:42+00:00
+70,5,Drinks,Regular Lemonade,,2.50,true,2025-02-03T01:57:24+00:00
+71,5,,Fried Pickle Burger,,19.90,true,2025-02-06T03:26:33+00:00
+72,5,Salads,Chop Chop Salad,"Heart of romaine, Italian salami, chicken breast, basil, jack cheese, parmesan, tomato, chickpeas, and balsamic vinegar dressing.",16.90,true,2025-02-09T09:11:33+00:00
+73,5,,The Cure,"House ground beef, medium fried egg, bacon, cheddar cheese, love sauce, brioche bun, and crinkle cut fries.",19.90,true,2025-02-02T13:57:37+00:00
+74,5,Drinks,Mango Lemonade,,3.50,true,2025-01-15T18:28:11+00:00
+75,5,Salads,Gingham Salad,"Arcadian mix, candied pecans, seasonal fruit, orange segments, red onion, blue cheese, chicken breast, mango honey mustard dressing, and crostini.",16.90,true,2025-02-04T06:15:49+00:00
+76,5,Soups,Tomato Basil Soup,"Diced tomatoes, butter, onion, basil, cream, and parmesan crisp.",6.00,true,2025-02-05T20:48:40+00:00
+77,5,,Fountain Drink,"Coke, Diet Coke, Sprite, Mr Pibb, Fanta Orange",2.50,true,2025-01-27T01:59:51+00:00
+78,5,,Chicken Caesar Salad,,17.90,true,2025-01-24T17:29:44+00:00
+79,5,Starters,Cheese Platter,"Serves two to four people. Italian salami, prosciutto, parmesan crisp, two seasonal cheeses, candied pecans, apple, seasonal fruit, and crostini.",26.90,true,2025-01-30T20:06:36+00:00
+80,5,,Tiger Cake,"Chocolate cake layered with chocolate mousse, chocolate ganache, whip cream, and chocolate drizzle.",10.90,true,2025-02-01T20:36:27+00:00
+81,5,Picked for you,CBC Sandwich,"Grilled chicken breast, candied bacon, roasted tomato, provolone cheese, mango honey mustard, brioche bun, and crinkle cut fries.",16.90,true,2025-02-03T22:03:08+00:00
+82,5,,Chicken Piccata,"Parmesan asiago crusted chicken breast, lemon beurre blanc, capers, seasonal vegetable, and angel hair pasta.",26.90,true,2025-01-18T10:19:16+00:00
+83,5,Starters,House Tots,Served with signature love sauce and tarter.,9.90,true,2025-02-09T15:21:44+00:00
+84,5,Sandwiches,Shrimp Tacos,"Spicy shrimp, three pieces corn tortillas, slaw, cilantro lime vinaigrette, pickles red onion, lime crema, radish, jalapeno, and lime.",17.90,true,2025-01-31T10:37:37+00:00
+85,5,Mains,Lemon Cod with Artichoke and Capers,"Parmesan asiago crusted cod, lemon beurre blanc, capers, and artichoke hearts.",26.90,true,2025-01-17T18:50:23+00:00
+86,6,Picked for you,Dan Dan Noodle,"Spicy. Bean sprouts and ground pork. Fresh noodle house-made. Even eye closed, no matter what type of noodle you pick from our menu, we make sure it cheers you up.",11.99,false,2024-07-22T00:02:24+00:00
+87,6,Picked for you,Spicy Pork Wonton,Spicy.,7.99,true,2024-07-19T07:11:00+00:00
+88,6,Noodles,Mongolian Beef Chow Mein,"Spicy. Beef, green or red pepper, and onion. Fresh noodle house-made. Even eye closed, no matter what type of noodle you pick from our menu, we make sure it cheers you up.",14.75,true,2024-07-29T04:41:44+00:00
+89,6,,Kimchi Beef Noodle,,14.75,true,2024-08-01T06:30:12+00:00
+90,6,Fried rice,Vegetable Fried Rice,,11.99,true,2024-07-23T16:18:36+00:00
+91,6,Noodles,Spicy Noodle Soup,"Noodle, ground pork, vegetable, and spicy soup. Fresh noodle house-made. Even eye closed, no matter what type of noodle you pick from our menu, we make sure it cheers you up.",11.99,true,2024-07-25T20:10:45+00:00
+92,6,Fried rice,Shrimp Fried Rice,,12.99,true,2024-07-28T16:36:30+00:00
+93,6,,Chicken Patstickers,,5.99,true,2024-08-12T04:46:09+00:00
+94,6,Fruit Tea,Coke,,2.00,true,2024-08-10T12:35:54+00:00
+95,6,Milk Tea,Almond Milk Tea,,4.00,true,2024-07-30T21:45:39+00:00
+96,6,Picked for you,Pork Belly Chow Mein,"Spicy. Pork belly, cabbage, and green onion. Fresh noodle house-made. Even eye closed, no matter what type of noodle you pick from our menu, we make sure it cheers you up.",12.99,true,2024-08-01T00:59:07+00:00
+97,6,Noodles,Vegetable Chow Mein,"Vegetarian. Mix vegetables and tofu. Fresh noodle house-made. Even eye closed, no matter what type of noodle you pick from our menu, we make sure it cheers you up.",12.99,true,2024-07-30T14:48:08+00:00
+98,6,Appetizers,Wonton Soup,,7.99,true,2024-08-03T10:38:35+00:00
+99,6,,Kung Pao Chicken Chow Mein,"Spicy. Chicken, green or red pepper, onion, and peanut. Fresh noodle house-made. Even eye closed, no matter what type of noodle you pick from our menu, we make sure it cheers you up.",12.99,true,2024-07-19T04:12:03+00:00
+100,6,Milk Tea,Matcha Milk Tea,,4.00,true,2024-07-31T15:13:07+00:00
+101,6,Fruit Tea,Peach Tea,,4.00,true,2024-08-05T08:52:27+00:00
+102,6,Noodles,Short Ribs Noodle,,16.99,true,2024-08-04T04:37:06+00:00
+103,6,Appetizers,Vegetarian Spring Roll,,5.99,false,2024-08-08T09:07:05+00:00
+104,6,Milk Tea,Pudding Milk Tea,,4.00,true,2024-07-27T03:54:28+00:00
+105,6,Milk Tea,Taro Milk Tea,,4.00,true,2024-08-09T04:15:21+00:00
+106,6,Fruit Tea,Mango Tea,,4.00,true,2024-08-05T14:51:22+00:00
+107,7,Side order,Side Order Eel Sauce,,1.50,true,2024-03-03T13:38:55+00:00
+108,7,Salad Bowl,Regular Salmon Salad Bowl,"Choice of protein with salad base, pickled cucumber, avocado, carrot, red cabbage, edamame, sweet corn and seaweed salad.",16.95,true,2024-03-04T06:48:29+00:00
+109,7,Salad Bowl,Poke Ahi Tuna Salad Bowl,"Choice of protein with salad base, pickled cucumber, avocado, carrot, red cabbage, edamame, sweet corn and seaweed salad. Contains raw fish.",16.95,true,2024-02-10T07:02:59+00:00
+110,7,,Snow Crab Poke Bowl,"Choice of protein with rice base, pickled cucumber, avocado, edamame, green leaf lettuce and seaweed salad.",14.95,true,2024-02-20T05:08:18+00:00
+111,7,Poke Bowl,Reg Salmon Poke Bowl,"Choice of protein with rice base, pickled cucumber, avocado, edamame, green leaf lettuce and seaweed salad. Contains raw fish.",16.95,true,2024-02-21T06:25:51+00:00
+112,7,drinks,water,,2.00,true,2024-03-08T16:31:16+00:00
+113,7,Salad Bowl,Tofu Salad Bowl,"Choice of protein with salad base, pickled cucumber, avocado, carrot, red cabbage, edamame, sweet corn and seaweed salad.",13.95,true,2024-03-07T07:48:09+00:00
+114,7,drinks,Snapple,,3.95,false,2024-03-01T02:42:28+00:00
+115,7,Sushi Burrito,1 Evergreen Burrito,"Spicy ahi tuna, lettuce, cucumber, avocado, edamame and crispy onion.",17.95,true,2024-03-07T04:12:32+00:00
+116,7,,Tempura Shrimp Salad Bowl,"Choice of protein with salad base, pickled cucumber, avocado, carrot, red cabbage, edamame, sweet corn and seaweed salad.",15.95,true,2024-03-02T11:36:41+00:00
+117,7,Salad Bowl,Spicy Salmon Salad Bowl,"Choice of protein with salad base, pickled cucumber, avocado, carrot, red cabbage, edamame, sweet corn and seaweed salad. Contains raw fish.",16.95,true,2024-02-21T15:51:59+00:00
+118,7,Picked for you,5 Sumo Crunch Burrito,"Shrimp tempura, surimi crab, cucumber, crispy jalapeno, avocado, tempura flakes wrap outside",17.95,true,2024-02-18T19:20:13+00:00
+119,7,Side order,Pork Gyoza,,6.95,false,2024-03-06T11:17:12+00:00
+120,7,Salad Bowl,Snow Crab Salad Bowl,"Choice of protein with salad base, pickled cucumber, avocado, carrot, red cabbage, edamame, sweet corn and seaweed salad.",14.95,true,2024-02-18T10:40:30+00:00
+121,7,Poke Bowl,Spicy Ahi Tuna Poke Bowl,"Choice of protein with rice base, pickled cucumber, avocado, edamame, green leaf lettuce and seaweed salad. Contains raw fish.",16.95,true,2024-03-03T23:05:32+00:00
+122,7,Side order,Side Order Spicy Mayo,,1.50,false,2024-03-09T01:52:42+00:00
+123,7,Sushi Burrito,6 Fiery Chicken Burrito,"chicken karaage, lettuce, cucumber, red cabbage, carrot, sweet corn, crispy jalapeno",16.95,true,2024-03-05T22:12:22+00:00
+124,7,Poke Bowl,Reg Ahi Tuna Poke Bowl,"Choice of protein with rice base, pickled cucumber, avocado, edamame, green leaf lettuce and seaweed salad. Contains raw fish.",16.95,true,2024-02-14T08:04:53+00:00
+125,7,Poke Bowl,Broiled Eel Poke Bowl,"Choice of protein with rice base, pickled cucumber, avocado, edamame, green leaf lettuce and seaweed salad.",19.95,true,2024-02-23T20:06:43+00:00
+126,7,Poke Bowl,Poke Ahi Tuna Poke Bowl,"Choice of protein with rice base, pickled cucumber, avocado, edamame, green leaf lettuce and seaweed salad. Contains raw fish.",16.95,true,2024-02-18T04:01:28+00:00
+127,7,,Takoyaki,,7.95,true,2024-03-06T09:16:20+00:00
+128,7,Salad Bowl,Broiled Eel Salad Bowl,"Choice of protein with salad base, pickled cucumber, avocado, carrot, red cabbage, edamame, sweet corn and seaweed salad.",19.95,false,2024-02-11T15:59:22+00:00
+129,7,Salad Bowl,Poke Salmon Salad Bowl,"Choice of protein with salad base, pickled cucumber, avocado, carrot, red cabbage, edamame, sweet corn and seaweed salad. Contains raw fish.",16.95,true,2024-03-07T07:40:11+00:00
+130,7,,9 Seahawks Burrito,"Crispy salmon, cucumber, avocado, red cabbage, onion, carrot",16.95,true,2024-02-15T14:05:10+00:00
+131,7,drinks,jarritos,,3.95,true,2024-03-04T06:52:30+00:00
+132,7,Picked for you,2 Dancing Salmon Burrito,"Poke salmon, lettuce, cucumber, avocado, crispy jalapeno, masago",17.95,true,2024-02-10T01:15:00+00:00
+133,7,Poke Bowl,Tofu Poke Bowl,"Choice of protein with rice base, pickled cucumber, avocado, edamame, green leaf lettuce and seaweed salad.",13.95,true,2024-03-03T05:50:49+00:00
+134,7,Salad Bowl,Crispy Salmon Salad Bowl,"Choice of protein with salad base, pickled cucumber, avocado, carrot, red cabbage, edamame, sweet corn and seaweed salad.",15.95,true,2024-02-25T23:54:40+00:00
+135,7,Sushi Burrito,8 Vegan Burrito,"Poke tofu, cucumber, red onion, avocado, sweet corn, carrot and crispy onion.",14.95,true,2024-02-11T22:49:05+00:00
+136,7,Picked for you,3 Ninja Burrito,"Poke ahi tuna, cucumber, avocado, masago, crispy onion, sweet onion",17.95,true,2024-03-03T15:33:17+00:00
+137,7,Side order,Chicken Karaage,,7.95,true,2024-02-12T15:05:26+00:00
+138,7,Salad Bowl,Chicken Karaage Salad Bowl,"Choice of protein with salad base, pickled cucumber, avocado, carrot, red cabbage, edamame, sweet corn and seaweed salad.",15.95,true,2024-02-13T01:16:19+00:00
+139,7,Poke Bowl,Poke Salmon Poke Bowl,"Choice of protein with rice base, pickled cucumber, avocado, edamame, green leaf lettuce and seaweed salad. Contains raw fish.",16.95,true,2024-02-12T01:25:08+00:00
+140,7,drinks,Diet Coke,,3.95,false,2024-03-07T18:42:56+00:00
+141,7,Poke Bowl,Chicken Karaage Poke Bowl,"Choice of protein with rice base, pickled cucumber, avocado, edamame, green leaf lettuce and seaweed salad.",15.95,false,2024-02-13T14:12:10+00:00
+142,8,Breakfast - All Day,The Cracker Barrel's Country Boy Breakfast,"Starts with three farm fresh eggs , Fried Apples, Hashbrown Casserole, and grits. Plus Sirloin Steak , Sugar Cured or Country Ham (350-540 cal). Comes with Buttermilk Biscuits (160 cal each) and Sawmill Gravy (160 cal).",0.00,true,2024-03-22T22:25:48+00:00
+143,8,Beverages - All Day,Ginger Ale,32 oz Ginger Ale.,3.76,true,2024-03-16T15:09:29+00:00
+144,8,Grocery n' Games,Weazel Ball,"Is it alive The playful weazel chases and jumps the rolling motorball. The Weazel Ball is a fun surprise for all ages and is sure to bring hours of enjoyment. Requires 1 AA Battery, not included. Approximately 12 long. Ages 3 and up. Warning Chocking hazard - small parts. Not for children under 3 years.",12.99,true,2024-03-21T03:04:31+00:00
+145,8,,Peach Tea (Half Gallon),Peach puree added to a blend of our signature tea to make a Southern drink thats delicious and refreshing.,10.39,true,2024-03-20T06:56:30+00:00
+146,8,,Apple Juice (Large),16 oz Apple Juice.,3.76,true,2024-04-03T13:26:34+00:00
+147,8,Beverages - All Day,Orange Juice (Large),16 oz Orange Juice.,3.76,true,2024-04-04T12:03:20+00:00
+148,8,Grocery n' Games,English Mountain Bottled Spring Water,,2.98,true,2024-03-23T22:15:26+00:00
+149,8,Beverages - All Day,Reduced-Fat Milk,16 oz Reduced-Fat Milk.,3.89,true,2024-03-26T09:57:31+00:00
+150,8,Breakfast - All Day,Wild Maine Blueberry Pancakes,Three Buttermilk Pancakes n butter filled with Wild Maine Blueberries. Plus our Blueberry Syrup.,11.69,true,2024-04-03T17:33:10+00:00
+151,8,Grocery n' Games,Pecan Log - 3oz,"An old-fashioned tradition. Our Pecan Logs are a handmade creation of rich nougat, dipped in creamy caramel, then hand-rolled in fresh chopped pecans. This 3-oz. size is perfect for an afternoon snack",3.63,false,2024-03-24T00:31:35+00:00
+152,8,Beverages - All Day,Freshly Brewed Premium Decaf Coffee,Made with 100 Premium Quality Arabica Coffee Beans.,3.50,true,2024-04-10T07:43:21+00:00
+153,8,Kid's Menu,Scrambled Egg n Biscuit,One biscuit with a scrambled egg and a side of Hashbrown Casserole.,5.19,true,2024-03-22T07:02:38+00:00
+154,8,Family Meal Baskets,Freshly Brewed Premium Decaf Coffee (96 oz ),96 oz. Freshly Brewed Premium Decaf Coffee. Made with 100 Premium Quality Arabica Coffee Beans.,14.29,true,2024-04-08T03:01:45+00:00
+155,8,Family Meal Baskets,Freshly Brewed Premium Coffee (96 oz ),96 oz. Freshly Brewed Premium Coffee. Made with 100 Premium Quality Arabica Coffee Beans.,14.29,true,2024-03-19T22:09:11+00:00
+156,8,Breakfast - All Day,Two Eggs n' Biscuits,Two farm fresh eggs served with Buttermilk Biscuits.,6.88,true,2024-03-19T14:17:07+00:00
+157,8,Beverages - All Day,Old-Fashioned Lemonade,32 oz Old-Fashioned Lemonade.,3.76,true,2024-03-20T17:52:55+00:00
+158,8,Family Meal Baskets,Freshly Brewed Sweet Iced Tea (Half Gallon),A Half Gallon of Freshly Brewed Sweet Iced Tea.,6.49,true,2024-04-10T13:50:40+00:00
+159,8,,Sausage n' Biscuit,A Buttermilk Biscuit served with your choice of a Turkey Sausage or Smoked Sausage Pattie (210 280 cal).,4.28,false,2024-04-09T07:44:32+00:00
+160,8,Beverages - All Day,Dr Pepper,32 oz Dr. Pepper.,3.76,true,2024-04-03T00:13:08+00:00
+161,8,Grocery n' Games,Uno,"Uno is the classic card game that's easy to pick up and impossible to put down. The instruction guide included features options for tournaments, partner or two-handed play in addition to the original game.",10.39,true,2024-03-27T10:51:35+00:00
+162,8,Lunch n' Dinner - 10 30AM to Close,Loaded Hashbrown Casserole Tots,Our Hashbrown Casserole fried into crispy bite-sized tator tots loaded with bacon pieces and melted cheese. Served with Buttermilk Ranch.,6.75,true,2024-03-25T21:45:28+00:00
+163,8,Beverages - All Day,Skim Milk,16 oz Skim Milk.,3.89,true,2024-04-05T15:52:52+00:00
+164,8,Lunch n' Dinner - 10 30AM to Close,Buttermilk Biscuits (6),,5.19,true,2024-04-10T17:19:52+00:00
+165,8,Breakfast - All Day,Buttermilk Pancakes with 100 Pure Natural Syrup,Enjoy three golden Buttermilk Pancakes n butter. Plus 100 Pure Natural Syrup.,10.39,true,2024-04-02T15:55:04+00:00
+166,8,Beverages - All Day,Whole Milk,16 oz Whole Milk.,3.89,true,2024-04-10T23:56:43+00:00
+167,9,Snacks,Cashew Clusters,,5.45,true,2025-05-22T22:21:28+00:00
+168,9,Morning Sandwiches,Commuter Sandwich,"Egg, bacon, and tomato.",9.65,false,2025-05-13T06:58:38+00:00
+169,9,,Harvest Greens and Detox Smoothie,,6.95,true,2025-05-27T06:49:01+00:00
+170,9,Nitro and Cold Brew,Nitro,,5.39,true,2025-05-07T17:15:35+00:00
+171,9,,Mocha Latte,,5.95,true,2025-06-03T00:05:10+00:00
+172,9,,Summer Strawberry and Antioxidants Smoothie,,6.95,true,2025-05-10T07:04:16+00:00
+173,9,Frozen Drinks,Mocha Java Shake,,6.95,true,2025-05-25T05:25:20+00:00
+174,9,,Sausage and Egg Sandwich,"Egg, sausage, and Cheddar cheese.",9.75,true,2025-05-31T20:42:19+00:00
+175,9,,Java Shake,,6.95,true,2025-05-10T04:03:03+00:00
+176,9,,English Muffin,,2.75,true,2025-06-03T07:48:22+00:00
+177,9,Muffins,Muffin Bran,,4.80,true,2025-05-21T15:29:49+00:00
+178,9,Lunch Sandwiches,Avocado Toast Sandwich,"Crisp sourdough with sliced avocado,roasted tomatoes, and feta with a balsamic drizzle.",12.09,true,2025-05-31T04:38:56+00:00
+179,9,Essentials,Espresso,,4.25,true,2025-06-06T05:18:20+00:00
+180,9,,Signature Tuna Salad Sandwich,"Tuna, Cheddar, lettuce, and tomato.",12.09,true,2025-05-15T08:26:34+00:00
+181,9,Morning Sandwiches,Spinach Sandwich,"Fresh sauteed spinach, eggs, and aged Cheddar.",9.00,true,2025-05-08T07:51:02+00:00
+182,9,Muffins,Muffin Cranberry,,4.80,true,2025-05-12T04:30:55+00:00
+183,9,Nitro and Cold Brew,Cold Brew,,4.93,true,2025-05-13T04:06:38+00:00
+184,9,Lunch Sandwiches,Stacked Turkey Sandwich,"Smoked turkey, Monterey Jack, lettuce, roasted tomato, and mayo.",12.09,true,2025-05-13T08:46:36+00:00
+185,9,Breakfast Plates,Egg Favorite,"Scrambled eggs, bacon or sausage, seasoned potatoes, and toast.",12.39,true,2025-05-15T03:18:29+00:00
+186,9,,Caramel Java Shake,,6.95,true,2025-05-21T19:57:44+00:00
+187,9,,Blood Orange Sportea,,5.75,true,2025-05-20T22:28:55+00:00
+188,9,Salads,Spinach Salad,"Boiled egg, cheese, dried cranberries, pecan pieces, spinach, and poppy seed dressing.",10.99,false,2025-05-31T02:04:17+00:00
+189,9,Lunch Sandwiches,Chipotle Turkey Sandwich,"Turkey, Monterey Jack, lettuce, tomato, and chipotle ranch.",12.09,true,2025-05-19T11:53:09+00:00
+190,9,Salads,Southwest Chicken Salad,"Diced chicken, roasted corn, black beans, onion, tomato, guacamole, cheese (queso), lettuce, and chipotle ranch dressing.",11.79,true,2025-05-14T16:26:20+00:00
+191,9,,Traditional Burrito,"Bacon, egg, hash browns, scallion cream cheese, and Cheddar.",11.75,true,2025-06-05T18:14:39+00:00
+192,9,Scones,Scone Chocolate Chip,,4.05,true,2025-05-14T06:57:45+00:00
+193,9,,Cookie,,2.25,true,2025-05-21T01:46:13+00:00
+194,9,Essentials,Coffee,,3.95,true,2025-05-27T19:21:42+00:00
+195,9,Essentials,Hot Chocolate,,4.95,true,2025-06-01T07:28:34+00:00
+196,9,Breakfast Plates,Tator Bowl,"Seasoned potatoes covered with sausage gravy, topped with a fried egg and bacon pieces.",11.59,true,2025-05-07T18:54:27+00:00
+197,9,Morning Burritos,Daybreak Burrito,"Egg, seasoned potato, spicy chorizo, cholula sauce, cheese (queso), and fresh cilantro.",11.15,true,2025-05-22T03:45:41+00:00
+198,9,,Chicken Avocado Wrap,"Chicken, grilled onion, fresh spinach, and avocado.",12.50,false,2025-06-04T19:34:42+00:00
+199,9,,Blackberry Sportea,,5.75,true,2025-05-31T10:23:28+00:00
+200,9,Lunch Wraps,Buffalo Chicken Wrap,"Diced chicken, buffalo sauce, lettuce, and blue cheese dressing.",9.75,true,2025-05-29T08:11:03+00:00
+201,9,,Chai Latte,,5.95,true,2025-05-24T10:01:02+00:00
+202,9,Smart Fruit Smoothies,Super Fruit All Stars and Power Smoothie,,6.95,true,2025-06-03T01:03:38+00:00
+203,9,Frozen Drinks,Matcha,,6.95,true,2025-05-23T06:49:00+00:00
+204,9,Sportea Fusion,Lemonade Sportea,,5.95,true,2025-05-19T06:08:51+00:00
+205,10,Coffee and Espresso,The Five,,6.25,true,2024-12-10T10:43:36+00:00
+206,10,Bake House Pastries,Scone Biscuit,,6.25,true,2024-12-13T12:11:27+00:00
+207,10,Breakfast,Avodaise Eggs Benedict BLT,"Watercress, tomato, maple harissa bacon, poached eggs, avocado sauce, and brioche bun.",19.95,true,2024-12-02T09:14:23+00:00
+208,11,Picked for you,Ice Cream Cupcake Variety 6-Pack - Ready for Pick-Up Now,"Two of each of our Sweet Cream, Cake BatterTM Delux and Double Chocolate DevotionTM Ice Cream Cupcakes Sweet Cream Cupcake A rich Chocolate Cup filled with a layer of Yellow Cake, Fudge and Sweet Cream Ice Cream topped with fluffy White Frosting and White and Milk Chocolate Curls Cake BatterTM Delux Cupcake A rich Chocolate Cup filled with a layer of Red Velvet Cake, Fudge and Cake Batter Ice Cream topped with fluffy Pink Frosting and Rainbow Sprinkles Double Chocolate DevotionTM A rich Chocolate Cup filled with a layer of Devil's Food Cake, Fudge and Chocolate Ice Cream topped with fluffy White Frosting and an OREO Cookie",14.05,true,2024-08-25T02:03:10+00:00
+209,11,CreationsTM,OREO Cookie Confetti and Creme,"OREO Creme Ice Cream, OREO Cookies, Rainbow Sprinkles and Fudge",5.55,true,2024-08-09T21:38:46+00:00
+210,11,,Somewhere Over the Rain-doughTM,"Classic Cookie Dough Ice Cream with Frosting, Rainbow Sprinkles and Sugar Crystals",5.55,true,2024-08-10T09:32:12+00:00
+211,11,Shakes,Milk and OREO Cookies,Sweet Cream Ice Cream and OREO Cookies,0.00,true,2024-08-15T18:28:01+00:00
+212,11,CreationsTM,Dough-lightful Peanut ButterTM,"Classic Cookie Dough Ice Cream, Peanut Butter, Reese's Peanut Butter Cup and Sugar Crystals",5.55,true,2024-08-22T04:47:40+00:00
+213,11,CreationsTM,Don't Cry Over Spilled Silk,"Plant-based never tasted so good Silk Chocolate Almondmilk Frozen Dessert, Banana, Peanut Butter and Roasted Almonds",5.55,true,2024-08-18T20:29:58+00:00
+214,11,CreationsTM,OREO Overload,"Sweet Cream Ice Cream with Chocolate Chips, double the OREO Cookies and Fudge",5.55,true,2024-08-28T19:24:29+00:00
+215,11,Ready for Pick Up Now Cakes and Novelties,Mmmmmmint ChipTM - Ready for Pick Up Now,Layers of moist Devil's Food Cake and Mint Ice Cream with Chocolate Shavings wrapped in fluffy White Frosting,29.10,true,2024-08-18T06:37:48+00:00
+216,11,CreationsTM,Surrender to StrawberryTM,"Strawberry Ice Cream with Strawberries, Yellow Cake and Whipped Topping",5.55,true,2024-08-26T14:11:35+00:00
+217,12,,Side Regular Bacon,,4.99,true,2024-02-09T02:56:09+00:00
+218,12,A la Carte,Waffle,,7.99,true,2024-02-18T18:44:23+00:00
+219,12,Hot Off The Grill,Brunch Burger,"A steak double burger stacked with American cheese, caramelized diced onions, crispy bacon, and egg. Cooked to order",13.79,true,2024-02-06T11:25:12+00:00
+220,12,Signature Omelets,Baja Chicken Omelet,"A four-egg omelet loaded with bacon, andouille sausage, mushrooms, home fries, pepper jack cheese, pickled jalapenos and green chiles, topped with sausage gravy and hatch chiles, and served with a choice home fries or grits and toast",14.99,true,2024-02-06T23:13:13+00:00
+221,12,A la Carte,Half Waffle,,5.69,true,2024-02-22T10:33:29+00:00
+222,12,Drinks,Coffee,,3.49,true,2024-02-16T02:20:50+00:00
+223,12,Signature Omelets,Veggie Stir Fry Omelet,"Sauteed mushrooms, peppers, onions and tomatoes.",12.89,true,2024-03-02T17:11:26+00:00
+224,12,Signature Omelets,Shrimp and Grits Omelet,"Shrimp, andouille sausage, green peppers, sauteed onions, and Swiss cheese omelet served with fire-roasted tomato and spinach grits.",14.99,true,2024-02-12T23:37:05+00:00
+225,12,,Hot Cocoa,,3.89,true,2024-02-08T01:50:29+00:00
+226,12,Hot Off The Grill,BLT,"Five strips of bacon, lettuce, tomato and mayo on grilled Tuscan bread.",11.29,true,2024-02-22T19:31:59+00:00
+227,12,Salads,Spinach Salad,"Spinach, boiled egg, fresh strawberries, praline pecans, red onions and feta cheese tossed with our hot bacon dressing.",12.49,true,2024-02-15T22:25:25+00:00
+228,12,Hot Off The Grill,Chicken Salad Melt,House-made chicken salad with sauteed spinach and melted Swiss cheese on grilled Tuscan bread.,11.89,true,2024-03-03T13:15:50+00:00
+229,12,A la Carte,Sliced Tomato,,1.99,true,2024-02-26T15:06:54+00:00
+230,13,Drinks,Mountain Dew (Can),,1.00,true,2024-01-22T06:25:04+00:00
+231,13,,Half Cheese and Half Pepperoni Pizza (Whole) (28 ),,36.00,true,2024-01-31T15:48:02+00:00
+232,13,Picked for you,Rocky Balboa,Philly cheesesteak and crispy onions.,6.00,true,2024-01-18T02:03:54+00:00
+233,13,Dipping Sauces and Extras,Ranch (Cup),,0.50,true,2024-01-22T23:14:36+00:00
+234,13,Pizza,Half Cheese and Half Sausage Pizza (Whole) (28 ),,36.00,true,2024-01-31T05:27:05+00:00
+235,13,Drinks,Joe's Tea - Peach,,2.50,true,2024-01-06T03:14:13+00:00
+236,13,Pizza,Cheese Pizza,,4.50,true,2024-01-27T20:49:32+00:00
+237,13,Picked for you,Chicken Wings,,7.50,true,2024-01-17T15:32:12+00:00
+238,13,Pizza,Pepperoni and Italian Sausage Pizza,,5.50,true,2024-01-14T22:12:13+00:00
+239,13,Drinks,Joe's Tea - Lemon,,2.50,true,2024-01-20T20:34:48+00:00
+240,13,Drinks,Joe's Tea - 1 2 and 1 2,,2.50,true,2024-01-12T23:36:58+00:00
+241,13,Picked for you,Italian Sausage Pizza (Slice),,5.50,true,2024-01-10T09:27:20+00:00
+242,13,Pizza,The Appollo (Whole) (28 ),"Kalamata olives, feta, and peppers.",39.00,true,2024-01-05T16:01:37+00:00
+243,13,Pizza,Pepperoni Pizza,,5.50,true,2024-01-25T03:41:33+00:00
+244,13,Pizza,1 2 and 1 2 Pizza (Whole) (28 ),Create your own pizza.,36.00,true,2024-01-21T11:11:25+00:00
+245,13,Drinks,Diet Coke (Can),,1.00,true,2024-01-08T03:06:33+00:00
+246,13,Drinks,IBC Rootbeer,,1.50,true,2024-01-19T14:45:06+00:00
+247,13,Drinks,Coke (Can),,1.00,true,2024-01-12T06:43:54+00:00
+248,13,Picked for you,IBC Black Cherry,,1.50,true,2024-01-29T22:33:07+00:00
+249,13,,The Angry Dwarf,Roasted red peppers and garlic pesto.,6.50,true,2024-01-21T12:21:04+00:00
+250,13,Dipping Sauces and Extras,Marinara (Cup),,0.50,true,2024-01-16T23:36:49+00:00
+251,13,Drinks,Bottled Water,,1.00,true,2024-01-16T05:29:17+00:00
+252,13,Drinks,Joe's Tea - Raspberry,,2.50,false,2024-01-27T03:29:23+00:00
+253,14,Sides,Egg Rolls,"Filling included pork, egg, taro, carrot, and noodles.",9.97,true,2024-10-03T23:22:40+00:00
+254,14,Sides,Cream Cheese (6 pcs),Served with sweet and sour sauce.,6.97,true,2024-09-28T19:23:04+00:00
+255,14,Picked for you,Shrimp Tempura,8 pcs,8.50,true,2024-10-04T02:44:33+00:00
+256,14,Sunny Bowls,Sunny Bowl,"Lemongrass chicken, white rice, mayonnaise, cucumber, pickled carrots, lettuce, cilantro, jalapeno, homemade soy sauce, stir-fried white onion, and fried egg.",11.97,true,2024-09-27T10:22:00+00:00
+257,14,,Steak and Egg Bowl,"Garlic steak, White Rice, Cucumber, Lettuce, Cilantro, Jalapeno, Stir-fried White Onion, and lime wedges Side homemade sweet and sour sauce",11.97,true,2024-10-13T08:01:53+00:00
+258,14,Picked for you,Shrimp Bowl,"Lemongrass Shrimp, White Rice, Cucumber, Lettuce, Cilantro, Jalapeno, Stir-fried White Onion, and lime wedges Side homemade sweet and sour sauce",11.97,true,2024-10-15T16:44:30+00:00
+259,14,,Dr Pepper,,3.50,true,2024-09-19T03:35:51+00:00
+260,14,Drinks,Lemonade,,3.50,true,2024-10-08T14:51:19+00:00
+261,14,,Grilled Pork Bowl,"Honey glazed grilled pork, white rice, chopped cucumber, stir-fried white onion mayonnaise, cucumber, pickled carrots, lettuce, cilantro, and jalapenos.",11.97,true,2024-09-30T18:01:17+00:00
+262,14,Sunny Bowls,Tofu Bowl,"Lemongrass tofu, white rice, mayonnaise, cucumber, pickled carrots, lettuce, cilantro, jalapeno, homemade soy sauce, and stir-fried white onion.",11.97,true,2024-09-21T17:52:54+00:00
+263,14,Best Sellers,Chicken Bowl,"Grilled lemongrass chicken, white rice, cilantro, green onion, chopped lettuce, lime wedges, mayonnaise, cucumber, pickled carrots, lettuce, cilantro, jalapeno, sweet, and sour homemade sauce.",11.97,true,2024-09-17T21:17:58+00:00
+264,14,Picked for you,Steak Bowl,"Garlic steak, white rice, cucumber, salad, pickled carrots, stir-fried white onion, and crushed peanuts.",11.97,true,2024-10-09T23:53:37+00:00
+265,14,Sides,Steamed Edamame with Garlic,Our famous drip broth in a 16 ounces container.,4.97,true,2024-09-27T11:30:22+00:00
+266,14,Drinks,Red Thai Milk Tea,,5.75,true,2024-09-22T16:00:16+00:00
+267,14,Drinks,Coke,,3.50,true,2024-10-04T02:12:15+00:00
+268,14,,Diet Coke,,3.50,true,2024-10-12T07:18:51+00:00
+269,14,,Fried Potstickers,Served With Homemade Soy Sauce,7.50,true,2024-09-23T13:58:36+00:00
+270,14,,Sprite,,3.50,true,2024-09-20T21:18:46+00:00
+271,15,Beverages,X2 Energy Raspberry,,2.79,true,2025-09-13T00:29:17+00:00
+272,15,Fresh Fit for KidsTM Meal,Kid's Veggie Delite,Got a kid who loves vegetables above all else Our Veggie Delite Kids' meal piles all their favorites on freshly baked bread. Fresh apple slices and an ice cold bottle of low-fat milk or Honest Kids make for a tasty meal thats also a better-for-them option. Subway Fresh Fit for Kids meals are prepared in front of you and are not a diet program.,4.79,true,2025-09-01T05:49:31+00:00
+273,15,Chopped Salads,Veggie Delite Chopped Salad,"Crispy, crunchy and classically delicious. Try a delicious combination of lettuce, tomatoes, green peppers, black olives and onions with your choice of condiments.",6.39,false,2025-09-19T22:25:46+00:00
+274,15,6 Subs,Meatball Marinara Sub (6 ),"A Subway Restaurants favorite. Enjoy Italian style meatballs drenched in irresistible marinara sauce, served on freshly baked bread.",4.59,true,2025-08-24T09:37:56+00:00
+275,15,Chopped Salads,Meatball Marinara Chopped Salad,"We take Italian-style meatballs, drench them in marinara sauce, and then serve em with your choice of crisp veggies. Buon appetito",6.59,false,2025-09-02T18:28:56+00:00
+276,15,Footlong Subs,Tuna Sub (Footlong),"Our tasty Tuna sandwich is simply sumptuous. Flaked tuna, mixed with mayo, and your choice of veggies, this local favorite can be built to suit your craving.",7.89,true,2025-09-18T08:29:06+00:00
+277,15,Breakfast Sandwiches (6 ),Egg and Cheese Breakfast Sub (6 ),A classic for a reason. Our Egg and Cheese is simply delicious. Enjoy a fluffy egg omelet with melted cheese toasted on freshly baked bread or flatbread. It's unbeatable.,4.29,true,2025-09-17T20:24:10+00:00
+278,15,Beverages,1 Low Fat Milk,,2.19,true,2025-09-01T10:18:20+00:00
+279,15,Signature Wraps,Savory Rotisserie-Style Chicken Caesar Signature Wrap,"Who can resist the classic combination of a double portion of tender rotisserie-style chicken with seasoning and marinade, plus lettuce, tomatoes, Monterey cheddar cheese and Caesar dressing all on a spinach wrap Its fit for an emperor. Double Meat based on average 6 sub.",7.79,true,2025-09-02T06:10:02+00:00
+280,15,Chopped Salads,Tuna Chopped Salad,"Our tasty tuna salad is simply sumptuous. Flaked tuna, mixed with mayo, and your choice of vegetables, this local favorite can be built to suit your craving.",7.19,true,2025-08-29T02:37:02+00:00
+281,15,6 Subs,Tuna Sub (6 ),"Our tasty Tuna sandwich is simply sumptuous. Flaked tuna, mixed with mayo, and your choice of veggies, this local favorite can be built to suit your craving.",5.19,true,2025-09-19T21:04:23+00:00
+282,15,Beverages,Gatorade - Cool Blue,,2.19,false,2025-08-28T23:16:40+00:00
+283,15,Chopped Salads,Sweet Onion Chicken Teriyaki Chopped Salad,"This gourmet specialty is a flavorful blend of tender teriyaki-glazed chicken strips and our own fat-free Sweet Onion sauce, with vegetables of your choice.",7.69,true,2025-09-17T04:06:02+00:00
+284,15,6 Subs,Rotisserie-Style Chicken Sub (6 ),,5.69,true,2025-08-30T10:00:28+00:00
+285,15,Fresh Fit for KidsTM Meal,Kid's Roast Beef,"Lean, delicious roast beef and fresh, crisp veggies make this sandwich an ideal choice for kids. A side of apple slices and a bottle of ice cold low-fat milk or Honest Kids gives kids a better-for-you meal theyre sure to love. Subway Fresh Fit for Kids meals are prepared in front of you and are not a diet program.",4.79,true,2025-08-23T04:44:24+00:00
+286,15,,Honest Kids Juice,,1.19,true,2025-09-08T08:05:12+00:00
+287,15,,Steak and Cheese Sub (Footlong),"The two most elemental, irresistible ingredients in the world - piled high onto freshly baked bread and your choice of crisp veggies.",8.89,true,2025-09-02T11:54:52+00:00
+288,15,Footlong Subs,Black Forest Ham Sub (Footlong),The Black Forest Ham has never been better. Load it up with all the crunchy veggies you like on your choice of freshly baked bread.,6.59,true,2025-08-22T17:05:25+00:00
+289,15,Breakfast Sandwiches (Footlong),Egg and Cheese Breakfast Sub,A classic for a reason. Our Egg and Cheese is simply delicious. Enjoy a fluffy egg omelet with melted cheese toasted on freshly baked bread or flatbread. It's unbeatable.,6.59,true,2025-08-24T11:45:12+00:00
+290,15,Breakfast Sandwiches (6 ),Black Forest Ham Egg and Cheese Breakfast Sub (6 ),"Hello delicious Enjoy savory ham, melted cheese and egg all on a flatbread or your choice of freshly baked bread. Add your choice of toasty veggies for a tasty way to start the day",4.39,true,2025-09-11T09:09:31+00:00
+291,16,Noodles,107 Pork Rice Noodles,,13.19,true,2024-05-06T22:11:22+00:00
+292,16,Soup,11 Vegetable Tofu Soup (2),,9.54,true,2024-04-13T02:56:53+00:00
+293,16,Beef,63 Beef with Ginger and Scallions,,14.39,true,2024-05-04T20:42:33+00:00
+294,16,Beef,60 Pepper Steak,,14.39,true,2024-05-02T07:17:59+00:00
+295,16,Noodles,111 Combo Rice Noodles,,15.59,true,2024-05-05T09:51:34+00:00
+296,16,Chicken,49 Poached Chicken with Conpoy,,0.00,true,2024-05-03T03:26:33+00:00
+297,16,Seafood,68 Szechuan Shrimp,,15.59,true,2024-04-15T12:46:57+00:00
+298,16,Seafood,78 Stir-Fried Grouper Fillet with Veg,,17.99,true,2024-04-18T19:28:35+00:00
+299,16,,16 Seafood with Tofu Soup,,0.00,true,2024-04-24T23:04:18+00:00
+300,16,Seafood,67 Shrimp with Garlic Sauce,,15.59,true,2024-05-10T00:39:15+00:00
+301,16,Duck,31 Peking Duck 1 Style,,34.79,true,2024-04-27T09:31:24+00:00
+302,16,Seafood,81 Sauteed Squid with Hot Peppers,,15.59,true,2024-05-10T14:40:01+00:00
+303,16,Soup,8 Hot and Sour Soup (1),,3.00,true,2024-05-03T15:16:18+00:00
+304,16,Noodles,105 Combo Lo Mein,,15.59,true,2024-05-02T11:52:24+00:00
+305,16,,112 Singapore Rice Noodles,,15.59,true,2024-04-17T03:57:25+00:00
+306,16,Rice,97 Beef Fried Rice,,13.19,true,2024-05-08T09:00:25+00:00
+307,17,,Big Bacon Classic Triple,"Three quarters of a pound of fresh, never-frozen beef, Applewood smoked bacon, American cheese, crisp lettuce, tomato, pickle, ketchup, mayo, mustard, and onion on a toasted bun. Its big. Its classic. Its got bacon.",9.86,true,2025-05-27T22:49:08+00:00
+308,17,Fresh-Made Salads,Taco Salad,"Made fresh daily with Wendys signature lettuce blend, shredded cheddar cheese, diced tomatoes, salsa, sour cream, tortilla chips, and our famous, hearty chili. A fresh take on tacos perfect for Tuesdays, Wednesdays, or any other days for that matter.",9.74,true,2025-06-05T20:52:22+00:00
+309,17,,Baconator Fries,"Our natural-cut, skin-on, sea-salted fries topped with warm, creamy cheese sauce, shredded cheddar, and crispy Applewood smoked bacon. The only fries worthy of the Baconator name.",4.22,true,2025-06-06T02:56:58+00:00
+310,17,Hamburgers,Jr Cheeseburger,"Fresh beef topped with cheese, pickles, onion, ketchup, and mustard on a toasted bun. Its done just right, and just the right size.",2.69,true,2025-05-15T19:03:49+00:00
+311,17,Chicken Nuggets and More,Hot Honey Chicken Sandwich (Grilled),"Herb-marinated grilled chicken breast topped with pepper jack cheese, Applewood smoked bacon, crunchy dill chips, and a drizzle of habanero hot honey sauce all on a toasted bun. Not too hot. Not too sweet. Not to be missed.",7.86,true,2025-05-30T09:24:39+00:00
+312,17,Chicken Nuggets and More,Spicy Asiago Ranch Club,"A juicy chicken breast marinated and breaded in our unique, fiery blend of peppers and spices to deliver more flavor inside and out, topped with thick Applewood smoked bacon, Asiago cheese, creamy ranch sauce, crisp lettuce, and tomato, all on a toasted bun. So hot youll wanna give your mouth a heads up.",7.98,false,2025-05-12T08:35:34+00:00
+313,17,,Chili Cheese Fries,"Our natural-cut, skin-on, sea-salted fries topped with our hearty chili and rich, creamy cheese sauce. Easy to love. Hard to beat.",4.22,true,2025-06-08T00:10:56+00:00
+314,17,Chicken Nuggets and More,Hot Honey Chicken Sandwich (Classic),"A juicy, lightly breaded crispy chicken breast topped with pepper jack cheese, Applewood smoked bacon, crunchy dill chips, and a drizzle of habanero hot honey sauce all on a toasted bun. Sweet, sweet burn.",7.86,true,2025-05-14T21:21:26+00:00
+315,17,Fresh-Made Salads,Parmesan Caesar Salad,"Made fresh daily with romaine lettuce, grilled chicken breast, Italian cheeses, crunchy Parmesan crisps, and creamy Caesar dressing. One bite will tell you why its king of more than just the Romaines.",9.74,true,2025-05-20T04:30:45+00:00
+316,17,Combos,Asiago Ranch Chicken Club Combo,"A juicy, lightly breaded chicken breast taken over the top with thick Applewood smoked bacon, Asiago cheese, creamy ranch sauce, crisp lettuce, and tomato, all on a toasted bun. A club favorite thats anything but boring.",11.86,true,2025-06-02T06:26:42+00:00
+317,17,Chicken Nuggets and More,Classic Chicken Sandwich,"A juicy, lightly breaded crispy chicken breast with crunchy lettuce, tomato, mayo, and the perfect pickles, all on a toasted bun. Its a flawless blend of nostalgia and excitementkinda like your all-time favorite song, only better cause you can eat it.",6.69,true,2025-05-15T02:44:14+00:00
+318,17,Fresh-Made Salads,Southwest Avocado Salad,"Made fresh daily with Wendys signature lettuce blend, pepper jack cheese, diced tomatoes, cool, creamy avocado, Applewood smoked bacon, and grilled chicken breast hot off the grill, all topped with Marzetti Simply Dressed Southwest Ranch Dressing. Its zesty and Southwesty",9.74,true,2025-06-05T20:45:00+00:00
+319,17,Beverages,Simply Orange Juice,100 Pure squeezed pasteurized orange juice. A delicious orange juice with a taste thats the next best thing to fresh squeezed.,3.04,true,2025-05-23T09:12:33+00:00
+320,17,Beverages,Vanilla Frosty-ccino,"Smooth, cold-brewed coffee swirled with our legendary vanilla Frosty mix and served over ice.",3.28,true,2025-05-30T16:36:21+00:00
+321,17,Hamburgers,Bacon Double Stack,"Two fresh, never-frozen beef patties, Applewood smoked bacon, cheese, ketchup, mustard, pickle and onion. Bacon makes even the Double Stack better.",4.57,true,2025-06-08T15:31:06+00:00
+322,17,Chicken Nuggets and More,10 PC Crispy Chicken Nuggets,"100 white-meat chicken breaded to crispy perfection and served with your choice of 6 dipping sauces including Buttermilk Ranch, BBQ, Sweet and Sour, Honey Mustard, or Ghost Pepper Ranch. Theyre trending in our restaurants and Twitter feed alike.",5.51,true,2025-06-05T21:18:09+00:00
+323,17,Hamburgers,Bourbon Bacon Cheeseburger,"A quarter-pound of fresh, never-frozen beef topped with Applewood smoked bacon, American cheese, crispy onions, and a sweet, smoky bourbon bacon sauce that is, essentially, a sauce made with real bourbon and real bacon. Read that part about the sauce again, and well see you soon.",7.51,true,2025-05-22T20:15:11+00:00
+324,17,,Family Chili,"Roughly 1.5 quarts of our classic chilithe only chili made with our fresh, never-frozen beef. Its rich, meaty, and perfectly seasoned. Now, some people may say 1.5 quarts is too much chili. Around here, we call those people, wrong.",11.74,true,2025-05-23T03:02:13+00:00
+325,17,Combos,Spicy Chicken Sandwich Combo,"A juicy chicken breast marinated and breaded in our unique, fiery blend of peppers and spices to deliver more flavor inside and out, cooled down with crisp lettuce, tomato, and mayo. Its the original spicy chicken sandwich, and the one you crave",10.56,false,2025-05-24T20:38:49+00:00
+326,17,Combos,Bourbon Bacon Cheeseburger Combo,"A quarter-pound of fresh, never-frozen beef topped with Applewood smoked bacon, American cheese, crispy onions, and a sweet, smoky bourbon bacon sauce that is, essentially, a sauce made with real bourbon and real bacon. Read that part about the sauce again, and well see you soon.",11.39,true,2025-05-26T21:37:32+00:00
+327,17,Combos,Big Bacon Cheddar Cheeseburger Combo,"A quarter-pound of fresh, never-frozen beef, covered in creamy cheddar cheese and bacon jam, topped with Applewood smoked bacon, crispy onions, and a slice of American cheese, all on a pillow-soft, toasted cheddar bun. Were calling it our cheesy, bacony masterpiece, but you can just call it delicious if you want.",11.62,true,2025-05-16T19:33:14+00:00
+328,17,Beverages,Pure Life Bottled Water,"Natural, pure, refreshing, and delicious.",2.34,true,2025-05-29T07:36:05+00:00
+329,17,Wendy's Kids' Meal,Kids' Hamburger,"Fresh, never frozen beef hot off the grill and topped with ketchup, just the way your child wants it. Its what every kid deserves.",5.51,true,2025-05-11T08:22:19+00:00
+330,17,,Sunburst Melon Lemonade,"Our all-natural lemonade mixed with the light and sunny flavors of watermelon, cantaloupe, and strawberry.",3.04,true,2025-06-04T14:42:39+00:00
+331,18,,Monster Math Balance Scale,"Balance cool toys with this STEM toy. The rotatable eye catches the eyes of your little one. Includes a monster scale, 2 scale pans, 19 little monster weights, 1-10 number weights and 30 double sided flash cards.",19.95,true,2024-08-11T13:45:32+00:00
+332,18,,Wood Stacking Monster Game,Your child with have so much fun creating new ways of stacking these adorable cute monster blocks and knocking them down.,22.95,true,2024-08-16T08:07:36+00:00
+333,18,Monster Games Toys and Gear,LOL Monster Yogurt Plush,Add some joy to your order with this Monster Yogurt laughing plush doll.,9.95,true,2024-08-12T08:05:08+00:00
+334,18,Beverages,Specialty Sodas,Choose one flavor of specialty soda.,2.75,true,2024-08-20T06:15:05+00:00
+335,18,Monster Games Toys and Gear,Air Powered Balloon Cars with Monster Pump,"Toy comes with two cars, a bag of balloons and pump. 3",11.95,true,2024-08-06T10:32:04+00:00
+336,18,,Bottled Water,Ozarka 16.9 oz,1.25,false,2024-08-10T15:42:54+00:00
+337,18,,Monster Paddle Ball Game,Add some old school fun to your order Monster picture will vary.,1.99,true,2024-07-25T03:01:32+00:00
+338,18,Picked for you,The Giant,32 oz bowl with your choice of delicious frozen yogurt. Your choice of frozen yogurt served with your choice of toppings (up to four toppings) and your choice of sauces (up to two sauces). Order includes a reusable thermal bag,19.95,false,2024-08-06T02:22:44+00:00
+339,18,Picked for you,20 oz Bowl With Fresh Made Waffle Cone,Your choice of frozen yogurt served with your choice of toppings (up to four) and your choice of sauces (up to two). The order includes a reusable thermal bag,11.25,true,2024-07-29T03:05:24+00:00
+340,18,,PBJ Plush Jelly Monster - attendants choice,Order this item and we will send our favorite.,8.99,true,2024-08-05T12:25:49+00:00
+341,18,Monster Games Toys and Gear,Leakproof Bento Box- Yumbox,Six compartment Yumbox designed for little kids. Teaches balanced eating habits.,28.96,true,2024-07-22T20:12:21+00:00
+342,18,Monster Games Toys and Gear,Game Night Favorite - Monster Fight,Use your imagination to put together any pieces and summon your most powerful monster to fight,19.95,true,2024-08-12T08:56:58+00:00
+343,18,Monster Games Toys and Gear,No More Monsters Under My Bed Book and Badge,"This charmingly illustrated picture book will have little ones giggling all the way to bedtime Kids and adults alike will love the goofy, adorable, not-too-spooky monsters, and the socially positive messages about sharing and conquering your fearseven if you need the help of a little magic to do it And best of allevery book comes with a FREE interactive no-more-monsters patch.",11.95,true,2024-08-09T22:10:25+00:00
+344,18,,Build Your Own Frozen Yogurt,A pint-sized bowl with your choice of delicious frozen yogurt. Your choice of frozen yogurt served with your choice of toppings (up to four toppings) and your choice of sauces (up to two sauces).,7.95,true,2024-08-02T15:17:54+00:00
+345,18,Monster Games Toys and Gear,Movable Eyes Monster Activity Book,"This kit includes book, 6 markers, 2 pencils, 1 sharpener, and 18 stickers.",10.99,true,2024-08-08T15:50:04+00:00
+346,18,Picked for you,Mischief Maker,A classic toy made better for modern kids - authentic design meets exciting foam popping action,19.95,true,2024-07-24T12:29:08+00:00
+347,18,Beverages,Love Potion Energy Drink,The pursuit of love can be exhausting. This 12 ounce can may be the only thing between you and your soulmate.,3.49,false,2024-08-13T18:51:09+00:00
+348,18,,Scratch and Scribble Monsters,These cute monsters and their whimsical pals want to be your friends in this fun scratch art kit. Simply scratch the illustrated guided cards to reveal the googly-eyed monsters and their crazy-looking friends or add your own patterns and designs.,10.95,true,2024-08-06T15:56:31+00:00
+349,18,Picked for you,My Mix - Toppings in a Bag,Choose up to 4 dry toppings to create a custom snack mix Total weight 12 oz.,7.79,true,2024-08-19T07:15:32+00:00
+350,18,Beverages,Canned Soda,Your choice of soda,1.29,true,2024-08-11T17:50:55+00:00
+351,18,,Unicorn Elixir Energy Drink,Following your dreams may take a little more energy today,3.49,true,2024-08-11T03:05:48+00:00
+352,19,Pizza,Meatball Pepperoni,Meatball Pepperoni,14.99,true,2024-05-20T13:36:07+00:00
+353,19,Lunch,Papadia and Pepsi Bundle,Papadia and Pepsi Bundle,0.00,true,2024-05-16T06:15:22+00:00
+354,19,Desserts,Dessert,Dessert,7.00,true,2024-05-13T15:59:41+00:00
+355,19,Pizza,Fiery Buffalo Chicken,Fiery Buffalo Chicken,14.99,true,2024-05-11T00:57:24+00:00
+356,19,Pizza,The Works,The Works,14.99,true,2024-05-14T22:01:13+00:00
+357,19,Lunch,20 Ounce Pepsi,20 Ounce Pepsi,0.00,true,2024-05-22T11:09:28+00:00
+358,19,,Philly Cheesesteak,Philly Cheesesteak,14.99,true,2024-05-12T16:10:38+00:00
+359,19,Lunch,Cheesesticks,Cheesesticks,0.00,true,2024-05-12T14:43:33+00:00
+360,19,,Epic Stuffed Crust Create Your Own Pizza,Epic Stuffed Crust Create Your Own Pizza,15.99,true,2024-05-13T22:14:49+00:00
+361,19,Sides,Rolls,Rolls,7.00,true,2024-05-09T03:53:56+00:00
+362,19,Pizza,Fresh Spinach and Tomato Alfredo,Fresh Spinach and Tomato Alfredo,14.99,true,2024-05-29T11:47:39+00:00
+363,19,,Breadsticks,Breadsticks,7.00,true,2024-06-01T20:54:19+00:00
+364,19,Lunch,Chicken Poppers,Chicken Poppers,0.00,true,2024-05-27T07:07:07+00:00
+365,20,FRUIT and SIDES,Bar-B-Que Flavored Potato Chips,Brand or type of chips depend on product availability,1.01,true,2025-08-13T10:21:24+00:00
+366,20,,Breakfast Club (580 cal),"Fresh-cracked egg, nitrite-free ham, crispy bacon, melted cheddar and Swiss, tomato, on toasted multigrain wheat.",7.06,true,2025-08-27T10:35:58+00:00
+367,20,SMALL GATHERINGS,Meatballs in Marinara (2960 cal),"New and appetizing for your event 30 beef and pork meatballs tossed then baked in our family-recipe, seasoned marinara sauce. (Serves 10)",27.80,true,2025-08-23T08:38:09+00:00
+368,20,SMALL GATHERINGS,Deli Sliders Tray (3750 cal),"Cold, mini sandwiches on potato slider buns 12 Roasted Turkey Sliders and 12 Ham-Salami Sliders with provolone, shredded lettuce and Roma tomato. Mayo and mustard on the side. (Serves 12)",55.51,true,2025-08-21T03:30:52+00:00
+369,20,SALADS and WRAPS,Ranchero Wrap Regular,"Grilled, 100 antibiotic-free chicken breast, cheddar, jalapenos, pico de gallo, Southwest spices, ranch dressing, toasted in an organic wheat wrap. Served with blue corn chips and salsa.",10.70,true,2025-08-01T11:49:38+00:00
+370,20,SMALL GATHERINGS,Modern Meat and Cheese Tray (11140 cal),"Party-perfect sliced pepperoni and hard salami, cubed pepper jack and cheddar, kalamata and queen stuffed green olives, fire-roasted piquillo peppers, artichoke hearts, pesto aioli, our popular garlic toasties and flatbread. (Serves 10)",90.50,true,2025-08-12T16:00:52+00:00
+371,20,,Texas Style Spud Original,"Chopped pit-smoked beef brisket, barbecue sauce, cheddar, butter on a baked potato.",11.05,true,2025-08-03T02:44:54+00:00
+372,20,SPECIALTY SANDWICHES,Amy's Turkey-O (Manager's Special),"A half sandwich served with your choice of a cup of soup, fresh fruit or Mac and Cheese. Roasted turkey breast, sliced avocado, jalapeno pepper jack, red onions, Roma tomatoes, leafy lettuce, stone-ground mustard, on a toasted everything bun.",10.82,true,2025-08-23T08:19:20+00:00
+373,20,SOUPS,Cup Spicy Seafood Gumbo,"Spice up your meal Starting with a traditional roux, fresh fish, wild Gulf shrimp, real okra, onions and bell peppers throughout, our gumbo is sure to remind you of The Big Easy. Its topped with fluffy white rice and parsley.",5.46,true,2025-08-26T21:40:41+00:00
+374,20,FAMOUS FAVORITES,Hot Corned Beef Sandwich Regular,"1 2 pound of hot corned beef. Your choice of bread, topped the way you like it. Also served with chips or baked chips (150 100 cal) and a pickle (5 cal). Click Customize to select your sandwich toppings.",12.76,true,2025-07-31T17:20:25+00:00
+375,20,SOUPS,Bowl Chili,"With chunks of lean ground beef, lots of fresh herbs and spices in a thick and robust tomato-based sauce, hot and hearty best describes it. Our Texas chili is pure satisfaction- by itself or matched with a sandwich.",7.28,true,2025-08-26T11:34:25+00:00
+376,20,SOUPS,Cup Chicken Noodle Soup,"Taste our ever-popular combination of tender chicken, egg style pasta noodles and fresh veggies like celery and carrots...with just the right amount of fresh herbs and spices to warm you.",5.46,true,2025-08-14T08:09:04+00:00
