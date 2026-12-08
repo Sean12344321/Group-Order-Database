@@ -30,6 +30,7 @@ import argparse
 import csv
 import heapq
 import random
+import re
 from bisect import bisect_right
 from collections import defaultdict
 from datetime import date, datetime, time, timedelta, timezone
@@ -90,14 +91,154 @@ BUILDINGS = (
     "Life Science Building", "Management Building", "Main Library", "Student Activity Center",
 )
 
-FREEFORM_NOTES = (
-    "No utensils needed",
-    "Sauce on the side",
-    "Please pack separately",
-    "Extra napkins please",
-    "Less salt if possible",
-    "Cut in half please",
+# Context-aware freeform notes so desserts/drinks never receive savory notes like "Less salt"
+NOTES_BY_KIND: dict[str, tuple[str, ...]] = {
+    "hot_drink": (
+        "Extra sleeve please",
+        "No stirrer needed",
+        "Extra napkins please",
+        "Please pack separately",
+    ),
+    "cold_drink": (
+        "No straw needed",
+        "Please secure lid tightly",
+        "Extra napkins please",
+        "Please pack separately",
+    ),
+    "dessert": (
+        "Please pack carefully",
+        "No utensils needed",
+        "Extra napkins please",
+        "Please pack separately",
+    ),
+    "sushi": (
+        "No chopsticks needed",
+        "Extra soy sauce packets",
+        "Extra napkins please",
+        "Please pack separately",
+    ),
+    "salad": (
+        "Dressing on the side",
+        "No utensils needed",
+        "Extra napkins please",
+        "Please pack separately",
+    ),
+    "soup_noodle": (
+        "Please secure lid tightly",
+        "No utensils needed",
+        "Extra napkins please",
+        "Please pack separately",
+    ),
+    "pizza": (
+        "Please cut neatly",
+        "Extra napkins please",
+        "Please pack separately",
+    ),
+    "cuttable_savory": (
+        "Cut in half please",
+        "Sauce on the side",
+        "No utensils needed",
+        "Extra napkins please",
+        "Please pack separately",
+    ),
+    "savory": (
+        "Less salt if possible",
+        "Sauce on the side",
+        "No utensils needed",
+        "Extra napkins please",
+        "Please pack separately",
+    ),
+    "general_safe": (
+        "No utensils needed",
+        "Extra napkins please",
+        "Please pack separately",
+    ),
+}
+
+HOT_DRINK_RE = re.compile(
+    r"\b(coffee|espresso|latte|cappuccino|mocha|americano|macchiato|chai|hot tea|hot chocolate|cocoa)\b",
+    re.IGNORECASE,
 )
+COLD_MARKER_RE = re.compile(r"\b(iced|ice|cold|frozen|frappe|blended|smoothie|shake|milkshake|slush)\b", re.IGNORECASE)
+DRINK_RE = re.compile(
+    r"\b(tea|boba|matcha|smoothie|soda|cola|coke|pepsi|sprite|lemonade|juice|beverages?|drinks?|milkshakes?|shakes?|water|frappe)\b",
+    re.IGNORECASE,
+)
+DESSERT_RE = re.compile(
+    r"\b(desserts?|cakes?|pies?|brownies?|cookies?|ice cream|sundaes?|gelato|yogurt|donuts?|doughnuts?|pastr\w*|cheesecakes?|churros?|tiramisu|custard|sorbet|muffins?|cupcakes?|sweets?|bakery|fudge|pudding|parfait|waffle cone)\b",
+    re.IGNORECASE,
+)
+SUSHI_RE = re.compile(r"\b(sushi|sashimi|maki|nigiri|hand rolls?|california rolls?|poke)\b", re.IGNORECASE)
+SALAD_RE = re.compile(r"\b(salads?|caesar|cobb)\b", re.IGNORECASE)
+SOUP_NOODLE_RE = re.compile(r"\b(soups?|chowder|broth|ramen|pho|udon|noodles?|stew|chili)\b", re.IGNORECASE)
+PIZZA_RE = re.compile(r"\b(pizza|calzone|flatbread)\b", re.IGNORECASE)
+CUTTABLE_SAVORY_RE = re.compile(
+    r"\b(burgers?|cheeseburgers?|sandwich\w*|subs?|hoagies?|cheesesteaks?|paninis?|wraps?|melts?|burritos?|quesadillas?|blt|club|gyros?|pita|bagels?)\b",
+    re.IGNORECASE,
+)
+SAVORY_RE = re.compile(
+    r"\b(chicken|wings?|tenders?|nuggets?|steaks?|ribeye|sirloin|beef|pork|ribs|bbq|tacos?|enchiladas?|nachos?|fajitas?|pasta|spaghetti|penne|fettuccine|lasagna|curry|fried rice|teriyaki|biryani|dumplings?|fries|onion rings?|fish|shrimp|salmon|seafood|omelets?|eggs?|bacon|sausage|entrees?|mains?)\b",
+    re.IGNORECASE,
+)
+DESSERT_REST_RE = re.compile(r"\b(creamery|yogurt|ice cream|bakery|donuts?|doughnuts?|gelato|dessert|cupcake|cookie|sweets?)\b", re.IGNORECASE)
+CAFE_REST_RE = re.compile(r"\b(coffee|roasters?|tea|boba|smoothie|juice)\b", re.IGNORECASE)
+
+# Semantic conflict buckets so two mutually exclusive options (even with NULL category) are never paired.
+# More specific / anchored patterns come first to avoid cross-bucket collisions (e.g. "Regular Ice" vs "Regular").
+OPT_CONFLICT_BUCKETS: tuple[tuple[str, re.Pattern[str]], ...] = (
+    ("ice", re.compile(r"\b(regular ice|less ice|light ice|no ice)\b", re.IGNORECASE)),
+    ("steak_or_spice", re.compile(r"^(rare|medium rare|medium|medium well|well done|mild|spicy|extra spicy)$", re.IGNORECASE)),
+    ("temp", re.compile(r"^(hot|iced|blended|warmed up|room temperature)$", re.IGNORECASE)),
+    ("sweetness", re.compile(r"\b(full sweet|half sweet|lightly sweet|unsweetened)\b", re.IGNORECASE)),
+    ("milk", re.compile(r"\b(whole milk|oat milk|almond milk|soy milk)\b", re.IGNORECASE)),
+    ("roll_wrap", re.compile(r"\b(soy paper wrap|brown rice substitution|cucumber wrap)\b", re.IGNORECASE)),
+    ("crust", re.compile(r"\b(hand-tossed|thin crust|stuffed crust|gluten-free crust)\b", re.IGNORECASE)),
+    ("bread", re.compile(r"\b(brioche bun|pretzel bun|gluten-free bun|lettuce wrap|sourdough|ciabatta|whole wheat wrap|gluten-free bread)\b", re.IGNORECASE)),
+    ("tortilla", re.compile(r"\b(soft corn tortilla|flour tortilla|crispy shell)\b", re.IGNORECASE)),
+    ("pasta_shape", re.compile(r"^(spaghetti|penne|fettuccine|gluten-free penne)$", re.IGNORECASE)),
+    ("wing_style", re.compile(r"^(bone-in|boneless)$", re.IGNORECASE)),
+    ("egg_style", re.compile(r"^(scrambled|over easy|sunny-side up|egg whites)$", re.IGNORECASE)),
+    ("dressing", re.compile(r"\b(caesar dressing|ranch dressing|balsamic vinaigrette|lemon herb vinaigrette)\b", re.IGNORECASE)),
+    ("size", re.compile(r"\b(small|large|oz|portion)\b|^regular$", re.IGNORECASE)),
+)
+
+
+def classify_note_kind(item_cat: str, item_name: str, rest_name: str) -> str:
+    """Classify an item for semantically safe freeform notes (using item + restaurant context)."""
+    text = f"{item_cat} {item_name}"
+    if HOT_DRINK_RE.search(text):
+        return "cold_drink" if COLD_MARKER_RE.search(text) else "hot_drink"
+    if DRINK_RE.search(text):
+        return "cold_drink"
+    if DESSERT_RE.search(text):
+        return "dessert"
+    if SUSHI_RE.search(text):
+        return "sushi"
+    if SALAD_RE.search(text):
+        return "salad"
+    if SOUP_NOODLE_RE.search(text):
+        return "soup_noodle"
+    if PIZZA_RE.search(text):
+        return "pizza"
+    if CUTTABLE_SAVORY_RE.search(text):
+        return "cuttable_savory"
+    if SAVORY_RE.search(text):
+        return "savory"
+    # Fall back to restaurant-type hint for branded item names (e.g., Cold Stone Creamery)
+    if DESSERT_REST_RE.search(rest_name):
+        return "dessert"
+    if CAFE_REST_RE.search(rest_name):
+        return "cold_drink"
+    # Ambiguous item: only allow universally safe packaging/utensil notes
+    return "general_safe"
+
+
+def option_conflict_key(cat: str, opt_name: str, opt_id: str) -> str:
+    """Group mutually exclusive options together even when menu_options.category is NULL."""
+    for bucket, pattern in OPT_CONFLICT_BUCKETS:
+        if pattern.search(opt_name):
+            return f"__bucket_{bucket}"
+    return cat if cat else f"__id_{opt_id}"
 
 
 def fmt_cents(cents: int) -> str:
@@ -131,17 +272,21 @@ def load_catalog(
     dict[int, list[datetime]],
     dict[int, list[tuple[int, int]]],
     dict[int, list[list[tuple[str, int]]]],
+    dict[int, tuple[str, ...]],
 ]:
-    """Load restaurants, available menu items (sorted by created_at), and grouped menu options."""
+    """Load restaurants, available menu items (sorted by created_at), grouped options, and safe notes."""
     rest_rows = read_csv(dataset_dir / "seed_restaurants.csv")
     item_rows = read_csv(dataset_dir / "seed_menu_items.csv")
     opt_rows = read_csv(dataset_dir / "seed_menu_options.csv")
 
-    rest_created: dict[int, datetime] = {
-        int(r["restaurant_id"]): parse_dt(r["created_at"]) for r in rest_rows
-    }
+    rest_created: dict[int, datetime] = {}
+    rest_names: dict[int, str] = {}
+    for r in rest_rows:
+        rid = int(r["restaurant_id"])
+        rest_created[rid] = parse_dt(r["created_at"])
+        rest_names[rid] = (r.get("name") or "").strip()
 
-    # Group menu_options by menu_item_id -> list of option groups (each group is list of (label, extra_cents))
+    # Group menu_options by menu_item_id -> conflict-safe option groups
     opts_raw_by_item: dict[int, dict[str, list[tuple[str, int]]]] = defaultdict(lambda: defaultdict(list))
     for o in opt_rows:
         iid = int(o["menu_item_id"])
@@ -149,7 +294,7 @@ def load_catalog(
         name = (o.get("name") or "").strip()
         extra_c = parse_cents(o["extra_price"])
         label = f"{cat}: {name}" if cat else name
-        cat_key = cat if cat else f"__id_{o['menu_option_id']}"
+        cat_key = option_conflict_key(cat, name, o["menu_option_id"])
         opts_raw_by_item[iid][cat_key].append((label, extra_c))
 
     options_by_item: dict[int, list[list[tuple[str, int]]]] = {
@@ -160,6 +305,7 @@ def load_catalog(
     # (Fallback to price >= 0 only if a restaurant has no priced available items)
     raw_avail: dict[int, list[tuple[datetime, int, int]]] = defaultdict(list)
     raw_zero: dict[int, list[tuple[datetime, int, int]]] = defaultdict(list)
+    notes_by_item: dict[int, tuple[str, ...]] = {}
     for m in item_rows:
         if (m.get("is_available") or "").strip().lower() != "true":
             continue
@@ -169,6 +315,12 @@ def load_catalog(
         iid = int(m["menu_item_id"])
         price_c = parse_cents(m["price"])
         dt = parse_dt(m["created_at"])
+        note_kind = classify_note_kind(
+            (m.get("category") or "").strip(),
+            (m.get("name") or "").strip(),
+            rest_names[rid],
+        )
+        notes_by_item[iid] = NOTES_BY_KIND[note_kind]
         if price_c > 0:
             raw_avail[rid].append((dt, iid, price_c))
         else:
@@ -193,7 +345,7 @@ def load_catalog(
     if not rest_ready:
         raise RuntimeError("No restaurants with available menu items found in dataset/seed_*.csv.")
 
-    return rest_ready, item_times_by_rest, items_by_rest, options_by_item
+    return rest_ready, item_times_by_rest, items_by_rest, options_by_item, notes_by_item
 
 
 def build_user_schedule(
@@ -299,17 +451,18 @@ def build_workday_order_plan(
 
 def pick_options_fast(
     groups: list[list[tuple[str, int]]] | None,
+    safe_notes: tuple[str, ...],
     rng: random.Random,
 ) -> tuple[int, str]:
-    """Select 0..2 options (at most 1 per category) returning (extra_cents, custom_preference)."""
+    """Select 0..2 non-conflicting options or a semantically safe note for the item."""
     if not groups:
         if rng.random() < 0.18:
-            return 0, rng.choice(FREEFORM_NOTES)
+            return 0, safe_notes[rng.randrange(len(safe_notes))]
         return 0, ""
 
     if rng.random() > 0.60:
         if rng.random() < 0.12:
-            return 0, rng.choice(FREEFORM_NOTES)
+            return 0, safe_notes[rng.randrange(len(safe_notes))]
         return 0, ""
 
     n_groups = len(groups)
@@ -357,7 +510,7 @@ def main() -> None:
     withdraw_day_prob: float = cfg["withdraw_day_prob"]  # type: ignore[assignment]
 
     # 1. Load prepared UberEats catalog
-    rest_ready, item_times_by_rest, items_by_rest, options_by_item = load_catalog(dataset_dir)
+    rest_ready, item_times_by_rest, items_by_rest, options_by_item, notes_by_item = load_catalog(dataset_dir)
     rest_ready_times = [x[0] for x in rest_ready]
     rest_ready_ids = [x[1] for x in rest_ready]
 
@@ -578,7 +731,9 @@ def main() -> None:
 
                         for _ in range(n_lines):
                             item_id, base_price_c = rest_items[rng.randrange(avail_item_count)]
-                            extra_c, custom_pref = pick_options_fast(options_by_item.get(item_id), rng)
+                            extra_c, custom_pref = pick_options_fast(
+                                options_by_item.get(item_id), notes_by_item[item_id], rng
+                            )
                             if not custom_pref:
                                 null_custom_pref += 1
                             unit_price_c = base_price_c + extra_c
