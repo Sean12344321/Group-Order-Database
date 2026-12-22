@@ -8,4 +8,5 @@
 psql -d group_order_db -c "DROP SCHEMA IF EXISTS group_order_app CASCADE;"
 psql -d group_order_db -f schema.sql
 psql -d group_order_db -f import_data.sql
+psql -d group_order_db -f demo_queries.sql
 ```
